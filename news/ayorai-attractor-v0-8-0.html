@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1829">
+<title>AYORAI ATTRACTOR v0.8.0 — release, APIs e estado científico</title>
+<meta name="description" content="Relatório da release AYORAI ATTRACTOR v0.8.0: APIs documentais, rastreabilidade, segurança e resultados do benchmark com limitações explícitas.">
+<link rel="canonical" href="https://ayorinha.github.io/global-tech-news-ai/news/ayorai-attractor-v0-8-0.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AYORAI ATTRACTOR v0.8.0 — release e estado técnico">
+<meta property="og:description" content="APIs documentais, rastreabilidade, segurança e estado do benchmark; sem alegações de nova acurácia confirmatória.">
+<meta property="og:image" content="https://ayorinha.github.io/global-tech-news-ai/assets/ayorai-attractor-banner.jpg">
+<style>
+:root{color-scheme:dark;--bg:#0b1829;--card:#10243a;--line:#29445e;--cyan:#00d4ff;--text:#eef6ff;--muted:#abc0d3;--amber:#ffd166}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 Inter,system-ui,Arial,sans-serif}
+header{padding:14px max(18px,calc((100% - 920px)/2));border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;align-items:center}a{color:var(--cyan)}header a{text-decoration:none;color:var(--text);font-weight:800}
+main{max-width:920px;margin:auto;padding:30px 18px 70px}.hero{width:100%;max-height:210px;object-fit:contain;background:#000;border:1px solid var(--line);border-radius:14px}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:3px 10px;margin:12px 6px 8px 0;font-size:.78rem;color:var(--cyan)}
+h1{font-size:clamp(1.8rem,5vw,2.8rem);line-height:1.15;margin:.4em 0}h2{font-size:1.35rem;margin:1.7em 0 .5em}
+.lead{font-size:1.13rem;color:#d9e8f6}.muted{color:var(--muted);font-size:.9rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:16px 19px;margin:16px 0}
+.warn{border-color:#806b32;background:#302b1d}.warn strong{color:var(--amber)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}.metric{background:var(--card);border:1px solid var(--line);padding:14px;border-radius:12px}.metric b{display:block;font-size:1.55rem;color:var(--cyan)}table{border-collapse:collapse;width:100%;font-size:.94rem}td,th{padding:10px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--muted)}
+nav{display:flex;gap:8px;flex-wrap:wrap}button{border:1px solid var(--line);background:var(--card);color:var(--text);padding:7px 12px;border-radius:8px;cursor:pointer}
+.lang{display:none}.lang.active{display:block}.links a{display:inline-block;margin:5px 12px 5px 0}
+footer{border-top:1px solid var(--line);margin-top:40px;padding-top:18px;color:var(--muted);font-size:.85rem}
+@media(max-width:600px){td,th{padding:7px 5px;font-size:.82rem}}
+</style>
+</head>
+<body>
+<header><a href="../index.html">AyoraiTech</a><a href="https://github.com/Ayorinha/ayorai-opensearch/releases/tag/v0.8.0">Release oficial ↗</a></header>
+<main>
+<img class="hero" src="../assets/ayorai-attractor-banner.jpg" alt="AYORAI ATTRACTOR">
+<nav aria-label="Language"><button data-lang="pt">PT</button><button data-lang="en">EN</button><button data-lang="es">ES</button></nav>
+<section class="lang active" id="pt" lang="pt-BR">
+<span class="tag">Release publicada · 13 nov. 2026</span><span class="tag">Apache-2.0</span><span class="tag">Atualizado · 8 dez. 2026</span>
+<h1>AYORAI ATTRACTOR v0.8.0</h1>
+<p class="lead">Uma versão de produto e segurança: verificação documental, comparação estruturada de campos, rastreabilidade e endurecimento da cadeia de dependências.</p>
+<div class="card warn"><strong>Limite científico importante</strong><br>A v0.8.0 não apresenta nova confirmação de acurácia. Os experimentos de benchmark desta versão são exploratórios em DEV; o split TEST não foi usado para validar esses experimentos. A avaliação confirmatória oficial mais recente do FactCG continua sendo a comparação C0/C10 de 4/12/2026.</div>
+<h2>O que entrou na v0.8.0</h2>
+<ul>
+<li><strong><code>POST /v1/check</code>:</strong> verifica afirmações ou respostas de IA contra documentos enviados em texto ou PDF com camada de texto. Evidências incluem offsets e página; <code>UNVERIFIED</code> representa abstenção.</li>
+<li><strong><code>POST /v1/fields</code>:</strong> compara valores informados (dinheiro, data, CPF/CNPJ, número e texto) com o documento, classificando conformidade, divergência, ambiguidade, ausência ou invalidade.</li>
+<li><strong>Rastreabilidade:</strong> identidade do rastro vinculada às páginas verificadas em <code>/v1/check</code> e ao documento completo em <code>/v1/fields</code>.</li>
+<li><strong>Segurança:</strong> auditoria estrita de dependências no CI; ambiente NLI moderno auditado separadamente; SBOM CycloneDX; credenciais do GitHub não persistidas pelo checkout dos workflows; permissões de escrita concedidas por job.</li>
+<li><strong>Benchmark DEV:</strong> emenda e reagregação exploratória do Learn then Test, cache DEV cifrado e ensemble E3 exploratório em DEV-A. Esses itens não são resultados confirmatórios.</li>
+</ul>
+<h2>Estado do benchmark internacional</h2>
+<div class="grid">
+<div class="metric"><b>75,62%</b><span>BA macro do FactCG C0 no TEST, limiar fixo 0,5</span></div>
+<div class="metric"><b>75,08%</b><span>BA macro do FactCG C10 no TEST, limiar fixo 0,5</span></div>
+<div class="metric"><b>14ª / 19</b><span>posição da linha FactCG C0 no snapshot de referência arquivado; não é uma nova entrada do AYORAI</span></div>
+</div>
+<div class="card"><strong>Conclusão confirmatória:</strong> C10 não foi confirmada e foi rejeitada pela ADR-014. O C0, protocolo oficial do FactCG, permanece como baseline. A leitura C0 reproduziu a linha publicada do FactCG no snapshot de referência; o modelo é de terceiros, não um modelo próprio do AYORAI.</div>
+<table><thead><tr><th>Condição</th><th>C0</th><th>C10</th></tr></thead><tbody>
+<tr><td>Limiar fixo 0,5 (comparável à tabela de referência)</td><td>75,62%</td><td>75,08%</td></tr>
+<tr><td>Limiar ajustado por dataset (métrica primária do pré-registro)</td><td>76,82%</td><td>76,55%</td></tr>
+</tbody></table>
+<p class="muted">A posição 14ª refere-se à linha do FactCG na tabela arquivada de 19 linhas, não a uma submissão nova nem a um ranking próprio do AYORAI. A medição com limiar por dataset não é diretamente comparável à tabela pública.</p>
+<h2>O que ainda não está demonstrado</h2>
+<ul><li>Nenhuma nova acurácia confirmatória introduzida pela v0.8.0.</li><li>Nenhuma certificação estatística LTT: o resultado oficial histórico da v0.7.0 permanece 0/11 coortes.</li><li>Nenhum benchmark RGC PT-BR congelado e validado externamente.</li><li>Nenhuma validação externa independente ou certificação regulatória automática.</li><li>O DOI de versão específico da v0.8.0 estava pendente de registro no Zenodo; o DOI conceitual permanece <a href="https://doi.org/10.5281/zenodo.23125082">10.5281/zenodo.23125082</a>.</li></ul>
+<h2>Histórico e documentação</h2>
+<p>O relatório <a href="ayorai-attractor-v0-7-0.html">v0.7.0</a> permanece disponível como registro histórico dos resultados DEV de 7/11/2026. Ele não foi substituído nem reescrito.</p>
+<div class="links"><a href="https://github.com/Ayorinha/ayorai-opensearch">Repositório</a><a href="https://github.com/Ayorinha/ayorai-opensearch/releases/tag/v0.8.0">Release v0.8.0</a><a href="https://github.com/Ayorinha/ayorai-opensearch/blob/main/docs/STATUS.md">Status técnico</a><a href="https://github.com/Ayorinha/ayorai-opensearch/blob/main/docs/adr/ADR-014-factcg-c10-reading.md">ADR-014</a><a href="https://github.com/Ayorinha/ayorai-opensearch/blob/main/docs/benchmarks/snapshots/LLM-AGGREFACT-LEADERBOARD-2026-11-07.md">Snapshot do benchmark</a></div>
+</section>
+<section class="lang" id="en" lang="en">
+<span class="tag">Release published · Nov 13, 2026</span><span class="tag">Apache-2.0</span><span class="tag">Updated · Dec 8, 2026</span>
+<h1>AYORAI ATTRACTOR v0.8.0</h1>
+<p class="lead">A product and security release: document-based claim checking, structured field comparison, traceability and software supply-chain hardening.</p>
+<div class="card warn"><strong>Important scientific limitation</strong><br>v0.8.0 introduces no new confirmatory accuracy result. Benchmark experiments in this release are exploratory on DEV; the TEST split was not used to validate them. The latest official confirmatory FactCG evaluation remains the C0/C10 comparison from Dec 4, 2026.</div>
+<h2>What shipped</h2>
+<ul><li><strong><code>POST /v1/check</code>:</strong> checks claims or AI responses against submitted text documents or text-layer PDFs. Evidence includes offsets and page references; <code>UNVERIFIED</code> means abstention.</li><li><strong><code>POST /v1/fields</code>:</strong> compares submitted values (money, dates, CPF/CNPJ, numbers and text) with a document.</li><li><strong>Traceability:</strong> trace identity binds to checked pages in <code>/v1/check</code> and the complete document in <code>/v1/fields</code>.</li><li><strong>Security:</strong> strict CI dependency auditing, separately audited modern NLI environment, CycloneDX SBOM, no persisted GitHub credential in workflow checkout, and job-scoped write permissions.</li><li><strong>DEV research:</strong> Learn then Test amendment and exploratory post-hoc reaggregation, encrypted DEV score cache, and exploratory E3 ensemble on DEV-A. These are not confirmatory results.</li></ul>
+<h2>International benchmark status</h2>
+<div class="grid"><div class="metric"><b>75.62%</b><span>FactCG C0 macro BA on TEST, fixed 0.5 threshold</span></div><div class="metric"><b>75.08%</b><span>FactCG C10 macro BA on TEST, fixed 0.5 threshold</span></div><div class="metric"><b>14th / 19</b><span>FactCG C0 row in the archived reference snapshot; not a new AYORAI entry</span></div></div>
+<div class="card"><strong>Confirmatory conclusion:</strong> C10 was not confirmed and was rejected by ADR-014. C0, the official FactCG protocol, remains the baseline. FactCG is a third-party model, not an AYORAI-owned model.</div>
+<table><thead><tr><th>Condition</th><th>C0</th><th>C10</th></tr></thead><tbody><tr><td>Fixed 0.5 threshold</td><td>75.62%</td><td>75.08%</td></tr><tr><td>Dataset-adjusted threshold</td><td>76.82%</td><td>76.55%</td></tr></tbody></table>
+<p class="muted">The 14th-place figure refers to the FactCG row in the archived 19-row table, not a new AYORAI submission. Dataset-adjusted thresholds are not directly comparable to the public leaderboard.</p>
+<h2>What remains unproven</h2>
+<ul><li>No new confirmatory accuracy result in v0.8.0.</li><li>No statistical LTT certification; the official historical v0.7.0 result remains 0/11 cohorts.</li><li>No frozen and externally validated RGC PT-BR benchmark.</li><li>No independent external validation or automatic regulatory certification.</li><li>The v0.8.0 version-specific Zenodo DOI was pending; the concept DOI is <a href="https://doi.org/10.5281/zenodo.23125082">10.5281/zenodo.23125082</a>.</li></ul>
+<h2>History and documentation</h2><p>The <a href="ayorai-attractor-v0-7-0.html">v0.7.0 report</a> remains available as the historical record of DEV results from Nov 7, 2026.</p>
+<div class="links"><a href="https://github.com/Ayorinha/ayorai-opensearch">Repository</a><a href="https://github.com/Ayorinha/ayorai-opensearch/releases/tag/v0.8.0">Release v0.8.0</a><a href="https://github.com/Ayorinha/ayorai-opensearch/blob/main/docs/STATUS.md">Engineering status</a><a href="https://github.com/Ayorinha/ayorai-opensearch/blob/main/docs/adr/ADR-014-factcg-c10-reading.md">ADR-014</a></div>
+</section>
+<section class="lang" id="es" lang="es">
+<span class="tag">Versión publicada · 13 nov. 2026</span><span class="tag">Apache-2.0</span><span class="tag">Actualizado · 8 dic. 2026</span>
+<h1>AYORAI ATTRACTOR v0.8.0</h1>
+<p class="lead">Una versión de producto y seguridad: verificación documental, comparación estructurada de campos, trazabilidad y refuerzo de la cadena de dependencias.</p>
+<div class="card warn"><strong>Límite científico importante</strong><br>La v0.8.0 no incorpora un nuevo resultado confirmatorio de precisión. Los experimentos de benchmark de esta versión son exploratorios en DEV; el split TEST no se utilizó para validarlos. La última evaluación confirmatoria oficial de FactCG sigue siendo la comparación C0/C10 del 4/12/2026.</div>
+<h2>Novedades</h2>
+<ul><li><strong><code>POST /v1/check</code>:</strong> verifica afirmaciones o respuestas de IA contra documentos de texto o PDF con capa de texto. Las evidencias incluyen offsets y página; <code>UNVERIFIED</code> significa abstención.</li><li><strong><code>POST /v1/fields</code>:</strong> compara valores (dinero, fecha, CPF/CNPJ, números y texto) con un documento.</li><li><strong>Trazabilidad:</strong> la identidad del rastro queda vinculada a las páginas verificadas en <code>/v1/check</code> y al documento completo en <code>/v1/fields</code>.</li><li><strong>Seguridad:</strong> auditoría estricta de dependencias, entorno NLI separado, SBOM CycloneDX, sin persistencia de credenciales GitHub en checkout y permisos de escritura por job.</li><li><strong>Investigación DEV:</strong> enmienda y reagregación exploratoria de Learn then Test, caché DEV cifrada y ensemble E3 exploratorio en DEV-A; no son resultados confirmatorios.</li></ul>
+<h2>Estado del benchmark internacional</h2>
+<div class="grid"><div class="metric"><b>75,62%</b><span>BA macro de FactCG C0 en TEST, umbral fijo 0,5</span></div><div class="metric"><b>75,08%</b><span>BA macro de FactCG C10 en TEST, umbral fijo 0,5</span></div><div class="metric"><b>14.º / 19</b><span>Fila FactCG C0 en la tabla de referencia archivada; no es una nueva entrada de AYORAI</span></div></div>
+<div class="card"><strong>Conclusión confirmatoria:</strong> C10 no fue confirmada y fue rechazada por ADR-014. C0, el protocolo oficial de FactCG, sigue siendo la baseline. FactCG es un modelo de terceros, no un modelo propio de AYORAI.</div>
+<table><thead><tr><th>Condición</th><th>C0</th><th>C10</th></tr></thead><tbody><tr><td>Umbral fijo 0,5</td><td>75,62%</td><td>75,08%</td></tr><tr><td>Umbral ajustado por dataset</td><td>76,82%</td><td>76,55%</td></tr></tbody></table>
+<p class="muted">La posición 14.ª se refiere a la fila FactCG de la tabla archivada de 19 filas, no a una nueva presentación de AYORAI. Los umbrales ajustados por dataset no son directamente comparables con la tabla pública.</p>
+<h2>Lo que aún no está demostrado</h2>
+<ul><li>La v0.8.0 no presenta nueva precisión confirmatoria.</li><li>No hay certificación estadística LTT; el resultado histórico oficial de v0.7.0 sigue en 0/11 cohortes.</li><li>No existe un benchmark RGC PT-BR congelado y validado externamente.</li><li>No hay validación externa independiente ni certificación regulatoria automática.</li><li>El DOI específico de la versión 0.8.0 estaba pendiente de registro en Zenodo; el DOI conceptual es <a href="https://doi.org/10.5281/zenodo.23125082">10.5281/zenodo.23125082</a>.</li></ul>
+<h2>Historial y documentación</h2><p>El informe <a href="ayorai-attractor-v0-7-0.html">v0.7.0</a> se conserva como registro histórico de los resultados DEV del 7/11/2026.</p>
+<div class="links"><a href="https://github.com/Ayorinha/ayorai-opensearch">Repositorio</a><a href="https://github.com/Ayorinha/ayorai-opensearch/releases/tag/v0.8.0">Versión v0.8.0</a><a href="https://github.com/Ayorinha/ayorai-opensearch/blob/main/docs/STATUS.md">Estado técnico</a><a href="https://github.com/Ayorinha/ayorai-opensearch/blob/main/docs/adr/ADR-014-factcg-c10-reading.md">ADR-014</a></div>
+</section>
+<footer>AYORAI ATTRACTOR · Anderson Leon Ayora · Licença Apache-2.0 · Relatório informativo, não certificação independente.</footer>
+</main>
+<script>
+const buttons=[...document.querySelectorAll("button[data-lang]")],sections=[...document.querySelectorAll(".lang")];
+function setLanguage(lang){sections.forEach(s=>s.classList.toggle("active",s.id===lang));buttons.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lang===lang)));document.documentElement.lang=lang==="pt"?"pt-BR":lang;}
+buttons.forEach(b=>b.addEventListener("click",()=>setLanguage(b.dataset.lang)));
+setLanguage("pt");
+</script>
+</body></html>
