@@ -6,16 +6,17 @@ Princípio central do trabalho: Inteligência ≠ Autorização ≠ Execução.
 
 ## Pesquisas e relatórios técnicos
 
-- [AYORAI ATTRACTOR — site oficial](https://ayorinha.github.io/ayorai-opensearch/): projeto brasileiro open source de auditoria técnica de respostas de inteligência artificial, afirmação por afirmação, com evidência rastreável.
-
-- [AYORAI ATTRACTOR — documento técnico](https://ayorinha.github.io/global-tech-news-ai/news/ayorai-attractor.html): arquitetura de verificação auditável por afirmação em respostas de IA, Judge determinístico, rastreabilidade e limites metodológicos. DOI: 10.5281/zenodo.23125082
-- [AYORAI ATTRACTOR v0.7.0 — avaliação DEV no LLM-AggreFact](https://ayorinha.github.io/global-tech-news-ai/news/ayorai-attractor-v0-7-0.html): resultados da partição DEV (não TEST) de três verificadores. DOI: 10.5281/zenodo.24045951
+- [AYORAI ATTRACTOR — site oficial](https://ayorinha.github.io/ayorai-opensearch/): projeto open source de auditoria técnica de respostas de IA, afirmação por afirmação, com evidências rastreáveis. Versão publicada: v0.8.0.
+- [AYORAI ATTRACTOR v0.8.0 — release e estado técnico](https://ayorinha.github.io/global-tech-news-ai/news/ayorai-attractor-v0-8-0.html): APIs documentais (/v1/check e /v1/fields), rastreabilidade, segurança da cadeia de dependências e estado do benchmark. Release publicada em 13/11/2026.
+- [AYORAI ATTRACTOR — documento técnico e arquitetura (v1.1)](https://ayorinha.github.io/global-tech-news-ai/news/ayorai-attractor.html): documento técnico de arquitetura; consulte o relatório v0.8.0 para o estado atual do software.
+- [AYORAI ATTRACTOR v0.7.0 — relatório histórico DEV](https://ayorinha.github.io/global-tech-news-ai/news/ayorai-attractor-v0-7-0.html): avaliação histórica DEV no LLM-AggreFact. Não é resultado TEST nem ranking.
 - [AYORAI Shield — AI Safety Research](https://ayorinha.github.io/global-tech-news-ai/shield-research.html): programa de pesquisa sobre identidade de agentes, autorização, avaliação adversarial e segurança de transações.
-- [AYORAI AI Laboratory](https://ayorinha.github.io/global-tech-news-ai/ai-radar.html): benchmark defensivo contínuo do AYORAI AI Shield e trilha de auditoria.
+- [AYORAI AI Laboratory](https://ayorinha.github.io/global-tech-news-ai/ai-radar.html): laboratório de pesquisa defensiva e trilha de auditoria.
 
 ## Código
 
 - [AYORAI ATTRACTOR (ayorai-opensearch)](https://github.com/Ayorinha/ayorai-opensearch)
+- [Release v0.8.0](https://github.com/Ayorinha/ayorai-opensearch/releases/tag/v0.8.0)
 - [AYORAI AI Shield](https://github.com/Ayorinha/ayorai-vision-intelligence)
 - [AYORAI](https://github.com/Ayorinha/ayorai)
 

@@ -3,8 +3,8 @@
     "id": 0,
     "category": "projeto",
     "title": "AYORAI ATTRACTOR",
-    "description": "Projeto open source de verificação de afirmações em respostas de IA, com evidências rastreáveis e decisão por Judge determinístico. Calibration V2 (LLM-AggreFact, DEV-A): BA cross-fitted de 74,68% para FactCG, 72,87% para MiniCheck e 62,57% para mDeBERTa. Métricas de modelos em desenvolvimento, não acurácia global de vereditos.",
-    "link": "news/ayorai-attractor.html",
+    "description": "Projeto open source de auditoria de respostas de IA, com Judge determinístico, verificação contra documentos/PDFs, conferência de campos e rastreabilidade. Release v0.8.0: melhorias de produto e segurança. No TEST oficial do LLM-AggreFact, baseline FactCG C0: BA macro de 75,62% no limiar 0,5; C10 não confirmada. Não é resultado de modelo próprio nem nova entrada no ranking.",
+    "link": "news/ayorai-attractor-v0-8-0.html",
     "repo": "https://github.com/Ayorinha/ayorai-opensearch",
     "tags": [
       "AI Safety",
@@ -15,14 +15,14 @@
       "Open Source"
     ],
     "status": "em desenvolvimento",
-    "version": "0.7.0",
+    "version": "0.8.0",
     "created_at": "2026-09",
     "image": "assets/ayorai-attractor-banner.jpg",
     "tier": "01 · VERIFICAÇÃO DE AFIRMAÇÕES",
     "featured": true,
     "pdf": "https://github.com/Ayorinha/ayorai-opensearch/blob/main/docs/institutional/AYORAI-ATTRACTOR-Documento-Tecnico-v1.1.pdf",
     "principal": true,
-    "description_en": "Open-source claim-verification project for AI responses, with traceable evidence and deterministic Judge decisions. Calibration V2 (LLM-AggreFact, DEV-A): cross-fitted BA of 74.68% for FactCG, 72.87% for MiniCheck and 62.57% for mDeBERTa. Development-stage model metrics, not end-to-end verdict accuracy.",
+    "description_en": "Open-source AI response auditing with a deterministic Judge, document/PDF claim checking, field comparison and traceability. Release v0.8.0 adds product and supply-chain security improvements. On the official LLM-AggreFact TEST, FactCG C0 baseline: 75.62% macro balanced accuracy at threshold 0.5; C10 was not confirmed. This is not an in-house model result or a new leaderboard entry.",
     "tier_en": "01 · CLAIM VERIFICATION",
     "tags_en": [
       "AI Safety",
@@ -32,12 +32,12 @@
       "Provenance",
       "Open Source"
     ],
-    "description_es": "Proyecto de código abierto para verificar afirmaciones en respuestas de IA, con evidencias trazables y decisiones de un Judge determinista. Calibration V2 (LLM-AggreFact, DEV-A): BA cross-fitted de 74,68% para FactCG, 72,87% para MiniCheck y 62,57% para mDeBERTa. Métricas de modelos en desarrollo, no exactitud global de veredictos.",
+    "description_es": "Proyecto open source de auditoría de respuestas de IA, con Judge determinista, verificación contra documentos/PDF, comparación de campos y trazabilidad. La versión 0.8.0 incorpora mejoras de producto y seguridad. En el TEST oficial de LLM-AggreFact, baseline FactCG C0: BA macro del 75,62% con umbral 0,5; C10 no fue confirmada. No es un resultado de un modelo propio ni una nueva entrada en el ranking.",
     "tier_es": "01 · VERIFICACIÓN DE AFIRMACIONES",
-    "release_date": "2026-11-07",
-    "version_doi": "10.5281/zenodo.24045951",
+    "release_date": "2026-11-13",
+    "version_doi": "pendente de registro no Zenodo",
     "concept_doi": "10.5281/zenodo.23125082",
-    "document_version": "1.1 (status updated 2026-11-07)"
+    "document_version": "Documento técnico público v1.1; estado do software atualizado em 2026-12-08"
   },
   {
     "id": 2,
