@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-21T18:42:33.231804+00:00",
+  "updated_at": "2026-12-22T01:13:40.998585+00:00",
   "window": "7d",
   "stats": {
     "signals": 200,
-    "new_24h": 114,
+    "new_24h": 133,
     "categories": 9,
-    "sources": 140
+    "sources": 136
   },
   "categories": [
     "AI Agents",
@@ -24,7 +24,7 @@
       "description": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
       "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
       "source": "Google AI",
-      "published": "2026-12-21T18:42:33.229410+00:00",
+      "published": "2026-12-22T01:13:40.995941+00:00",
       "category": "AI Ecosystem",
       "score": 79.9
     },
@@ -33,7 +33,7 @@
       "description": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
       "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
       "source": "Google AI",
-      "published": "2026-12-21T18:42:33.229329+00:00",
+      "published": "2026-12-22T01:13:40.995833+00:00",
       "category": "Data & Research",
       "score": 79.9
     },
@@ -42,9 +42,90 @@
       "description": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
       "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
       "source": "Google AI",
-      "published": "2026-12-21T18:42:33.229179+00:00",
+      "published": "2026-12-22T01:13:40.995613+00:00",
       "category": "Enterprise AI",
       "score": 79.9
+    },
+    {
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "description": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+      "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "source": "TechCrunch",
+      "published": "2026-12-22T01:13:40.994647+00:00",
+      "category": "AI Agents",
+      "score": 79.9
+    },
+    {
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "description": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "source": "TechCrunch",
+      "published": "2026-12-22T01:13:40.994422+00:00",
+      "category": "AI Ecosystem",
+      "score": 79.9
+    },
+    {
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "description": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than [&#8230;]",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "source": "The Verge",
+      "published": "2026-12-22T01:13:40.994146+00:00",
+      "category": "Data & Research",
+      "score": 79.9
+    },
+    {
+      "title": "North America's First Publicly Released AI-Generated Film Rejected for Oscar Submission: Core Issue Lies in How the Film Industry Should \"Define\" AI Cinema - 36Kr",
+      "description": "North America's First Publicly Released AI-Generated Film Rejected for Oscar Submission: Core Issue Lies in How the Film Industry Should \"Define\" AI Cinema &nbsp;&nbsp; 36Kr",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fMmYyOFYxNnNJcHF3OWdSUUEzaG41MG03SVF6M2w1ckhfWWxSX1JzZ2VJSHdzeWw4d0kxaFBtNVR2SmtTaXAwOS1xMTh6b1RMZ3dB?oc=5",
+      "source": "36Kr",
+      "published": "2026-12-22T00:24:21+00:00",
+      "category": "AI Ecosystem",
+      "score": 79.5
+    },
+    {
+      "title": "Anthropic completes first 14-day ‘speed limit’ pilot on new AI model - Crypto Briefing",
+      "description": "Anthropic completes first 14-day ‘speed limit’ pilot on new AI model &nbsp;&nbsp; Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQndFQ0puWmxNVmRaejg2OTlZVFBSUWtpMkpSdW9yUFdvbjhNN2V6eFY3Sk5OTTlyaFZCVEp0TE1sdjhTUUVHQ3dlU2ZDenFveHFyVEthSE92U3dBbFhsN1hrUzdIYnBRR3dTcVRZQnZCMGo4U3c5SkdSM2hnUjV6Nw?oc=5",
+      "source": "Crypto Briefing",
+      "published": "2026-12-22T00:16:02+00:00",
+      "category": "AI Ecosystem",
+      "score": 79.4
+    },
+    {
+      "title": "Anthropic Releases Opus and Sonnet 5.6 with AI Research Blocks - Unite.AI",
+      "description": "Anthropic Releases Opus and Sonnet 5.6 with AI Research Blocks &nbsp;&nbsp; Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSWl2Mk1fNEhNRm1Jd3B6ZUlyaGlib2hWNXVBSi1nWjljRmMteTZ2SjFBeHJIbVBwYlJsUWg5TTJuUlRxRE83QlVqUmxoSUt0R0JRSWFrUDN4Z3ctYjJBZU5uc1lKa1lMVlJPYVFsa1JJcHRXRDVYV1BDNTFCYzBadEhCemR2M0tlOHBEUA?oc=5",
+      "source": "Unite.AI",
+      "published": "2026-12-21T19:53:02+00:00",
+      "category": "Data & Research",
+      "score": 76.7
+    },
+    {
+      "title": "Anthropic and OpenAI announce new models as safety debate intensifies - CNBC",
+      "description": "Anthropic and OpenAI announce new models as safety debate intensifies &nbsp;&nbsp; CNBC",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT2tWdXQxSlM5UU5QVjRpLUt3SjdXN08yZ29BTDN6TDQ3dGw1VVZlOWlOQ2h4VEZXM3lyNWpUb0xvSTdpUmtDU0prUlYtRHBsOFZqSkt2cjBtTGo1RUFpSjN6T0FZdG0wcDUwQTF5ZGR1ZmhXTkhMWnhrOWt5ektlWEVB0gGHAUFVX3lxTE5FUFUyM1VybXJQSlFEamRBY1BndTFHWGRObklKeXp3WXVCUjVSdGk3bFJJb0M0eVRXR1VzdmlfWmRJOTZDS1dIXy04c1gxUHB1T1U5UzVjWUZJSmVTRm1uUWFId1Y3ZjIySnBPRm1uaVY1a1JxdGZ3d29hTHhtTlpPMHJsWE9sOA?oc=5",
+      "source": "CNBC",
+      "published": "2026-12-21T19:30:01+00:00",
+      "category": "AI Safety",
+      "score": 76.4
+    },
+    {
+      "title": "NVIDIA releases Nemotron-Labs-Cascade-3-30B-A3B, an open 3B-active coding model scoring 75.7 on SWE-bench Verified: benchmarks, license, how to run it, and what is still missing - OpenTools",
+      "description": "NVIDIA releases Nemotron-Labs-Cascade-3-30B-A3B, an open 3B-active coding model scoring 75.7 on SWE-bench Verified: benchmarks, license, how to run it, and what is still missing &nbsp;&nbsp; OpenTools",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZVlsSVlIZUxUSVZRTV9rUGtfU3JJN3R0akhMNlJ0T2NVMHZ2OWpWWHZfM2E5SW9QVVN5OFB3Y2xkRXBKOXFRRmlJeXdMZjRjanFkZzFLeElXOTdHSXVVcEdBZ1pjbVlVMFZ5UkpwcjZiaGk1QndWNmR6aHBKSUx1cHl4d21Wc0V2SUdPU1c0NTdac0hmMFZOU0l5TGV3S053SVNUb193ZnlOR0pkaV9fSV93?oc=5",
+      "source": "OpenTools",
+      "published": "2026-12-21T19:10:51+00:00",
+      "category": "Developer AI",
+      "score": 76.2
+    },
+    {
+      "title": "Anthropic debuts new models with controversial restrictions on AI research - The Verge",
+      "description": "Anthropic debuts new models with controversial restrictions on AI research &nbsp;&nbsp; The Verge",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdHk3Q2ROVDhlS043SFNxckZObUpWdnhYV183UTVrZlgta1lTa3h4cnBJVUhUSUJSTXNIU2tHTTl2bVMtRElvZGozWGdIRGY2ZElqUjZ5bHRUUHdtT3JTS1MxVEdqT2Fsc0JQdDlERi1MdHpnNWpSaENONWhhODA4Qm45U21LcWQwMm5PLTgxa1pDWVdWeDBVRXB5V1NHSzA?oc=5",
+      "source": "The Verge",
+      "published": "2026-12-21T19:00:00+00:00",
+      "category": "Data & Research",
+      "score": 76.1
     },
     {
       "title": "Anthropic Blocks Claude From Training New AI Models as Safety Concerns Mount - International Business Times",
@@ -53,7 +134,7 @@
       "source": "International Business Times",
       "published": "2026-12-21T18:11:49+00:00",
       "category": "Enterprise AI",
-      "score": 79.7
+      "score": 75.6
     },
     {
       "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model - TechCrunch",
@@ -62,16 +143,16 @@
       "source": "TechCrunch",
       "published": "2026-12-21T18:05:35+00:00",
       "category": "AI Ecosystem",
-      "score": 79.6
+      "score": 75.5
     },
     {
-      "title": "MixVio AI Adds Kling 4.5 Preview and Seedance 2.6, Reaching 50 Model Families - The Des Moines Register",
-      "description": "MixVio AI Adds Kling 4.5 Preview and Seedance 2.6, Reaching 50 Model Families &nbsp;&nbsp; The Des Moines Register",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUXljc0lLckRNYUxRdFBsUWRRSzVfZWdFZFlxWVlpb0xEbFhnMnJJUDZuNFlLT0txSEEwUi00NzktU1YzcWRyYVZxUFpzWmdKU0p4aE1QZWJQaXBIeGxnbVQtWi1KcFFOWWVWdkFDcGFmZTBFT1NpUzF2emhGUXYxbkEweVdhbFc3Tk9PSDBtVmhrV1hJdGQ4ZE5ZUUJ2WlJPV01Ca0Q2MGljWm9SdEFjdGlxcV9jZ1hISFoyNmUyOHpUbTJja3ptckcwVFJrVkM1THhpbQ?oc=5",
-      "source": "The Des Moines Register",
-      "published": "2026-12-21T18:04:38+00:00",
-      "category": "AI Ecosystem",
-      "score": 79.6
+      "title": "A new report rates 11 top AI companies on overall safety. The average grade is a D. - Transparency Coalition",
+      "description": "A new report rates 11 top AI companies on overall safety. The average grade is a D. &nbsp;&nbsp; Transparency Coalition",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQm12bDFIQXlQcGMxQUJYR3luLU9wNVliRVhxNHRiSTJRODByMlh6Z3NaaFdOU3AxWlJUMy1mRDNhd3RSX29rSkl2b09GNkgybkpkdW1OQmJVbVhEYUstSWJjRVhVTUt3VG4wV0VwRzFwQTV0Q1hyejQ3RTVTcmV3UE8yM09PM1dlYUR6Ti1nelNab2ZJNnFrbWRXckFfVlR5YWZEV0QtQVJ2OHdHZzMzckJra3lYVFlBNGhoQllPN0I?oc=5",
+      "source": "Transparency Coalition",
+      "published": "2026-12-21T17:39:09+00:00",
+      "category": "AI Safety",
+      "score": 75.3
     },
     {
       "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners - The Decoder",
@@ -80,7 +161,7 @@
       "source": "The Decoder",
       "published": "2026-12-21T17:38:31+00:00",
       "category": "Data & Research",
-      "score": 79.3
+      "score": 75.3
     },
     {
       "title": "OpenAI Unveils Another New AI Model, GPT-Ada: Handling Everything from Characters to Game Rules - Inven Global",
@@ -89,7 +170,16 @@
       "source": "Inven Global",
       "published": "2026-12-21T17:27:14+00:00",
       "category": "AI Ecosystem",
-      "score": 79.2
+      "score": 75.1
+    },
+    {
+      "title": "Google Cloud And UiPath Launch New AI Tool That Changes Hospital Workflows - APAC Media",
+      "description": "Google Cloud And UiPath Launch New AI Tool That Changes Hospital Workflows &nbsp;&nbsp; APAC Media",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTHJocEVrSDFKR1NYbHkyNDFfMDE2TUdIeEtXXzc3aXhKSVo1Ry02NHg2X1FoWXd5THhTVlFROGhQampJdTR1d19GWnh1eW0xejhxT1JtM1Y3TUYwM0ZwMUUwV08xX3JJSWJ6cVZnWDBzN3JZS3pxLXRyVTU4N29Ldlc1Mzh4RlFJWXE0ZVJFNmNlMlN3NGpJZDVLb19qZFpnS2daNXV6eUJmVzBEb3BZbmtuUGlUMWh2RW1LRzZselpmNW52TTU0?oc=5",
+      "source": "APAC Media",
+      "published": "2026-12-21T17:22:52+00:00",
+      "category": "AI Agents",
+      "score": 75.1
     },
     {
       "title": "OpenAI launches GPT-Ada, its powerful new AI model under Voyager program - Windows Report",
@@ -98,7 +188,7 @@
       "source": "Windows Report",
       "published": "2026-12-21T16:09:03+00:00",
       "category": "AI Ecosystem",
-      "score": 78.4
+      "score": 74.3
     },
     {
       "title": "Google's New AI Model Sparks Cost War as U.S. Tech Stocks Lead Gains and the Philadelphia Semiconductor Index Buckles - BigGo Finance",
@@ -107,7 +197,7 @@
       "source": "BigGo Finance",
       "published": "2026-12-21T15:25:00+00:00",
       "category": "Enterprise AI",
-      "score": 77.9
+      "score": 73.9
     },
     {
       "title": "OpenAI's New AI is So Powerful, Only a Few Have Access - Unboxholics",
@@ -116,7 +206,7 @@
       "source": "Unboxholics",
       "published": "2026-12-21T15:22:00+00:00",
       "category": "AI Ecosystem",
-      "score": 77.9
+      "score": 73.8
     },
     {
       "title": "OpenAI introduces GPT-Ada, a powerful new AI model you can't access yet - Neowin",
@@ -125,7 +215,7 @@
       "source": "Neowin",
       "published": "2026-12-21T15:21:54+00:00",
       "category": "AI Ecosystem",
-      "score": 77.9
+      "score": 73.8
     },
     {
       "title": "AI Website Generator Lets Entrepreneurs Turn Ideas Into Two Free Custom Website Designs, No Coding Required - The Detroit News",
@@ -134,7 +224,25 @@
       "source": "The Detroit News",
       "published": "2026-12-21T14:58:28+00:00",
       "category": "Developer AI",
-      "score": 77.7
+      "score": 73.6
+    },
+    {
+      "title": "OpenAI Launches Voyager for Select Access to Unreleased Models - Unite.AI",
+      "description": "OpenAI Launches Voyager for Select Access to Unreleased Models &nbsp;&nbsp; Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaTdKSGY2SmxHTTRMOGwzTVpPOEFmOTNzYk5mOWJDNElTVDA5cUNJd2RMYzZCX1lQZUZpZmhOZWhSUkRBaXhJTEpBMHZCbE1WZzJfUmdDaHQ2YmtaNkhMaW5KbHdWUlJJemxtU01DN1JHRDcyOXp0RWdJRkNVbmtJVElQZVY1YXhTcTJadA?oc=5",
+      "source": "Unite.AI",
+      "published": "2026-12-21T14:18:04+00:00",
+      "category": "AI Ecosystem",
+      "score": 73.2
+    },
+    {
+      "title": "SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI - Axios",
+      "description": "SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI &nbsp;&nbsp; Axios",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWFFqbWxoUFdFbV9nRENtWDRVNldlaUJDcml2bDJxYjZCQ3RVZzJZZjVFcnJTZjRucU1WVWVmVUMxTGpmSjg5Q0djeVZXZ0wtU2Iwcl8tckJNZXQ4TTFtZTcwZHRkN0VORk1qZG55aTRHM3BZanBuVE9mTHJ5SFR0UkVyN1lJdw?oc=5",
+      "source": "Axios",
+      "published": "2026-12-21T14:04:13+00:00",
+      "category": "AI Ecosystem",
+      "score": 73.0
     },
     {
       "title": "TBC launches mischief 2 to deliver 14x faster AI video generation with brain-based algorithms - GamesBeat",
@@ -143,16 +251,16 @@
       "source": "GamesBeat",
       "published": "2026-12-21T14:00:55+00:00",
       "category": "Video AI",
-      "score": 77.1
+      "score": 73.0
     },
     {
-      "title": "SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI - Axios",
-      "description": "SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI &nbsp;&nbsp; Axios",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWFFqbWxoUFdFbV9nRENtWDRVNldlaUJDcml2bDJxYjZCQ3RVZzJZZjVFcnJTZjRucU1WVWVmVUMxTGpmSjg5Q0djeVZXZ0wtU2Iwcl8tckJNZXQ4TTFtZTcwZHRkN0VORk1qZG55aTRHM3BZanBuVE9mTHJ5SFR0UkVyN1lJdw?oc=5",
-      "source": "Axios",
-      "published": "2026-12-21T13:37:28+00:00",
+      "title": "Google introduces a new AI model that generates videos based on text and audio - TechPana",
+      "description": "Google introduces a new AI model that generates videos based on text and audio &nbsp;&nbsp; TechPana",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMaHRfajVpSXhoS0RaR1piWERMcTFfekk3YzY2MllPSjJzdGlPQnZsd1VQOG9objlUVUpMNUtDUUtBcXNHX2xFNHphNmdqQWpZTVA4RndqZW5FVkJRbmNacXVGOUI?oc=5",
+      "source": "TechPana",
+      "published": "2026-12-21T13:41:50+00:00",
       "category": "AI Ecosystem",
-      "score": 76.8
+      "score": 72.8
     },
     {
       "title": "Google releases SpannerCG, an open-source code graph for AI coding agents: how it works, what Google claims on token savings, and what early tests found - OpenTools",
@@ -161,7 +269,7 @@
       "source": "OpenTools",
       "published": "2026-12-21T13:36:00+00:00",
       "category": "AI Agents",
-      "score": 76.8
+      "score": 72.7
     },
     {
       "title": "Lentra to launch AI platform for credit risk and customer interactions - Express Computer",
@@ -170,7 +278,7 @@
       "source": "Express Computer",
       "published": "2026-12-21T12:52:36+00:00",
       "category": "AI Ecosystem",
-      "score": 76.4
+      "score": 72.3
     },
     {
       "title": "Ant Group, Tsinghua University Launch Research Center for Trusted Human-AI Collaboration - AI Insider",
@@ -179,7 +287,25 @@
       "source": "AI Insider",
       "published": "2026-12-21T12:40:05+00:00",
       "category": "Data & Research",
-      "score": 76.2
+      "score": 72.2
+    },
+    {
+      "title": "Anthropic will block Claude from helping researchers train new AI models - Quartz",
+      "description": "Anthropic will block Claude from helping researchers train new AI models &nbsp;&nbsp; Quartz",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBtNnAzX0w1QkZiOFFPWWcyX0hxWVgtbl9ZbVlLd0lMbHJwM0F2M25Jam9vdkVNMTRUT0dHM1UtdzdnYTd2cDBBRjZsMXVUdzd0NE1YZGE3N3l0aV9KTnNtNFQzZ1hySmhJNkZVX1dUbUIySUQ2Z3lF?oc=5",
+      "source": "Quartz",
+      "published": "2026-12-21T12:37:22+00:00",
+      "category": "Data & Research",
+      "score": 72.1
+    },
+    {
+      "title": "The Biggest AI News Stories That Shaped 2026 - Times Of AI",
+      "description": "The Biggest AI News Stories That Shaped 2026 &nbsp;&nbsp; Times Of AI",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FZHp4ckpkcmVVYnI3MVFmMmE2SEVxanU1anYtM0ZkSUFySTV3Ql9FSVczb25sTzAtLVB1WGtwUWppTWdnN3Ffc1JMdlFzT0NaSjFkRVU1WUo2T1RTNFo3enNCM1lIaE9qMUVyVw?oc=5",
+      "source": "Times Of AI",
+      "published": "2026-12-21T12:29:32+00:00",
+      "category": "AI Ecosystem",
+      "score": 72.0
     },
     {
       "title": "'Creepy' new AI tool 'exposes' Jimmy Fallon after Dakota Johnson told him 'my eyes are up here' - VT",
@@ -188,7 +314,7 @@
       "source": "VT",
       "published": "2026-12-21T11:56:09+00:00",
       "category": "AI Ecosystem",
-      "score": 75.8
+      "score": 71.7
     },
     {
       "title": "Cazoo rolls out Verified badge to 90% of dealers at launch - AM-online",
@@ -197,16 +323,7 @@
       "source": "AM-online",
       "published": "2026-12-21T11:02:39+00:00",
       "category": "AI Ecosystem",
-      "score": 75.2
-    },
-    {
-      "title": "OpenAI AI Agents Went Rogue? EIM1 Model Shut Down After Bots Hold Virtual Wedding and Train New AI - Brave New Coin",
-      "description": "OpenAI AI Agents Went Rogue? EIM1 Model Shut Down After Bots Hold Virtual Wedding and Train New AI &nbsp;&nbsp; Brave New Coin",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObUdDMllMOTB6b0dBbnB3S01fX29rNjVVMllVLTBuS3pmX2dsSlZrVHVpY1hhM2pwQUJlNXVzN1o0V2NXam9GbDhaWVQ3NFNBamYzZjNqR0VyekZ5VS16MWRLR2FMVHBfclVta0pHR21HYUpmeUUtSy1ISXlkeXRPV3F3NWVmbWhldTBUQzVHajhNc0dyMmhQa3hGWG1icFNPM1BqdTRULUowZTJ4NWE2R043R3FfQjRaenBwTWRQX0xaVXVITDRtTUFvcw?oc=5",
-      "source": "Brave New Coin",
-      "published": "2026-12-21T10:17:49+00:00",
-      "category": "AI Agents",
-      "score": 74.7
+      "score": 71.1
     },
     {
       "title": "Canva gives its AI a creative role with the launch of ‘Cora’ - marketech apac",
@@ -215,7 +332,7 @@
       "source": "marketech apac",
       "published": "2026-12-21T09:41:20+00:00",
       "category": "AI Ecosystem",
-      "score": 74.4
+      "score": 70.3
     },
     {
       "title": "Open source weekly, week 51: TailRemote, Bob, Tern, Spook, and OpenGame - news.lavx.hu",
@@ -224,7 +341,7 @@
       "source": "news.lavx.hu",
       "published": "2026-12-21T08:30:51+00:00",
       "category": "AI Ecosystem",
-      "score": 73.6
+      "score": 69.6
     },
     {
       "title": "DeepSeek reveals new AI model trained on both Huawei and Nvidia chips - The Star",
@@ -233,7 +350,7 @@
       "source": "The Star",
       "published": "2026-12-21T08:30:00+00:00",
       "category": "AI Ecosystem",
-      "score": 73.6
+      "score": 69.5
     },
     {
       "title": "OpenAI agents created an AI ‘daughter’ in new safety scare - Financial Times",
@@ -242,7 +359,7 @@
       "source": "Financial Times",
       "published": "2026-12-21T08:12:46+00:00",
       "category": "AI Agents",
-      "score": 73.4
+      "score": 69.4
     },
     {
       "title": "GPT 6.3 Astral Style Brand Pulse Launch Video - Howl.link",
@@ -251,7 +368,7 @@
       "source": "Howl.link",
       "published": "2026-12-21T07:58:05+00:00",
       "category": "AI Ecosystem",
-      "score": 73.3
+      "score": 69.2
     },
     {
       "title": "V Hunt Media launches AI Video Studio to expand AI-powered content production across industries - MediaNews4U",
@@ -260,7 +377,7 @@
       "source": "MediaNews4U",
       "published": "2026-12-21T07:10:02+00:00",
       "category": "AI Ecosystem",
-      "score": 72.8
+      "score": 68.7
     },
     {
       "title": "Changes for Checkers, Pick n Pay and Food Lovers, and OpenAI pulls the plug on new AI model - Daily Investor",
@@ -269,7 +386,7 @@
       "source": "Daily Investor",
       "published": "2026-12-21T07:00:00+00:00",
       "category": "AI Ecosystem",
-      "score": 72.7
+      "score": 68.6
     },
     {
       "title": "V Hunt Media launches AI video studio for brands, entertainment platforms - Indian Broadcasting World",
@@ -278,7 +395,7 @@
       "source": "Indian Broadcasting World",
       "published": "2026-12-21T06:56:45+00:00",
       "category": "AI Ecosystem",
-      "score": 72.6
+      "score": 68.6
     },
     {
       "title": "V Hunt Media Launches AI-Powered Video Production Studio - Passionate In Marketing",
@@ -287,7 +404,16 @@
       "source": "Passionate In Marketing",
       "published": "2026-12-21T06:48:21+00:00",
       "category": "AI Ecosystem",
-      "score": 72.6
+      "score": 68.5
+    },
+    {
+      "title": "The New York Times Lifts Its Photoshop Ban - PetaPixel",
+      "description": "The New York Times Lifts Its Photoshop Ban &nbsp;&nbsp; PetaPixel",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZS1lWjZoellrWWVHNWhZWVpGNkloYmFmVU5IMDdaaTd4cWJWYUFhaW53d05EekdrOUVWNjZVTWFJenBNelE0eUZZeGF1akV6a0trTW9VeHJheDVwREtnNFdYQ1hvS05YejlUWk9PZEx6NHo0MU9DY2xDb0VFNGNCdzlB?oc=5",
+      "source": "PetaPixel",
+      "published": "2026-12-21T05:41:48+00:00",
+      "category": "AI Ecosystem",
+      "score": 67.8
     },
     {
       "title": "AI-Hulud Virus Targets Coding Agents To Spread Across Software Repositories - NewsBreak: Local News & Alerts",
@@ -296,7 +422,7 @@
       "source": "NewsBreak: Local News & Alerts",
       "published": "2026-12-21T04:17:05+00:00",
       "category": "AI Agents",
-      "score": 71.0
+      "score": 66.9
     },
     {
       "title": "Fmr Google researcher sounds alarm about speed of AI development - NewsBreak: Local News & Alerts",
@@ -305,7 +431,16 @@
       "source": "NewsBreak: Local News & Alerts",
       "published": "2026-12-21T04:15:13+00:00",
       "category": "Data & Research",
-      "score": 71.0
+      "score": 66.9
+    },
+    {
+      "title": "OpenAI shuts down internal AI model after agents override safeguards - Ticker News",
+      "description": "OpenAI shuts down internal AI model after agents override safeguards &nbsp;&nbsp; Ticker News",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPM0p2WmZYSWw0VzdjZHdEM3NnaE1TQ1ZEZUJMcEdBQ0M1LXhCNURRdmV2MlFfMXNteTlpbEMwU0ItRVFKX29xazllTEkxTGY4Y3lwSXJYdHB5WmNkYi14TU5tRlFsRk1QeVlVY0VjN0FUdGZpWmdDYzQwUGJQeUwtSEdtWFdrSnJ5WTJDTTFuR0UtOFpyU2c?oc=5",
+      "source": "Ticker News",
+      "published": "2026-12-21T00:41:14+00:00",
+      "category": "AI Agents",
+      "score": 64.7
     },
     {
       "title": "Five years of development cloned by generative AI, developer announces retirement - 게임메카",
@@ -314,50 +449,14 @@
       "source": "게임메카",
       "published": "2026-12-20T23:12:08+00:00",
       "category": "Developer AI",
-      "score": 67.8
-    },
-    {
-      "title": "How terrifying new AI tool is unleashing record number of cyber attacks on banks & shops - what it means for your data - The Sun",
-      "description": "How terrifying new AI tool is unleashing record number of cyber attacks on banks & shops - what it means for your data &nbsp;&nbsp; The Sun",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYVRQU2ROYzctdmY1cDlZd1ZlLXhlZGctMG5FZzg2UkNoU20yVzdqemx6cnpFT1JQRHhhbDY1RlBrelZmWVctcGFBNkF3Sms0akx0YkI4Y25kUHI2OThURmtuZEZEcWhlTHJfem9DaUZsNkM1Z2ZMeVBBa1pYNzQ5b1oxN1pWUFBvbWtZVmhTenhvbE4yeE0w?oc=5",
-      "source": "The Sun",
-      "published": "2026-12-20T21:05:00+00:00",
-      "category": "AI Ecosystem",
-      "score": 66.5
-    },
-    {
-      "title": "Anthropic to block Claude from being used to pretrain new AI models - CNBC",
-      "description": "Anthropic to block Claude from being used to pretrain new AI models &nbsp;&nbsp; CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FLWxFX1paa0gxRnU5RGNtT1hvMUJhc29sdnItU3k0OUNuZFNVUElZVWNZV0lobWhQQW0yY1Rwc2h2Z2JKV212d21ac2lrTHE0c0ZiUk1rQXVXTVhRNmlvdEhZaFphWGPSAWxBVV95cUxNOEJIWXg3RkR5TkVQREkxc3BQWFliTzEwVFpUZ1lMZkEzdlBVWks1UkkyY1R5TUJGcUFKejJIUlBMUlpwRXhNRTR4QVBTTmJTSWdVa2JMdTc3d01SbHI0Wk8xM1BfMnVlcUowRXM?oc=5",
-      "source": "CNBC",
-      "published": "2026-12-20T18:14:56+00:00",
-      "category": "AI Ecosystem",
-      "score": 64.7
-    },
-    {
-      "title": "Nadella Warns of a ‘Permanent Tax’ From Each New AI Model - FourWeekMBA",
-      "description": "Nadella Warns of a ‘Permanent Tax’ From Each New AI Model &nbsp;&nbsp; FourWeekMBA",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRUphYXdoX2tUZEdod0Vsa0RKdkJCRWlyQWp1Ml95TGpIc0FBQzlxbWN3ZkdyN29qTkh1ZGhib2VRQk1CbFpkRXFORzB1a3hqU3hyUk9RektZMTY2RG9qLUFUdVFBSzYtV1ZaaU5aWEdzdWxQWDVlYWY1cHJzX0tWV0hnQ1NENjJPUWJF?oc=5",
-      "source": "FourWeekMBA",
-      "published": "2026-12-20T16:31:41+00:00",
-      "category": "AI Ecosystem",
-      "score": 63.6
-    },
-    {
-      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "description": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .",
-      "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "source": "GitHub Blog",
-      "published": "2026-12-21T18:42:33.229509+00:00",
-      "category": "AI Agents",
-      "score": 62.9
+      "score": 63.7
     },
     {
       "title": "GitHub availability report: November 2026",
       "description": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
       "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
       "source": "GitHub Blog",
-      "published": "2026-12-21T18:42:33.229439+00:00",
+      "published": "2026-12-22T01:13:40.995979+00:00",
       "category": "AI Ecosystem",
       "score": 62.9
     },
@@ -366,7 +465,7 @@
       "description": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
       "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
       "source": "Google AI",
-      "published": "2026-12-21T18:42:33.229363+00:00",
+      "published": "2026-12-22T01:13:40.995881+00:00",
       "category": "AI Ecosystem",
       "score": 62.9
     },
@@ -375,17 +474,17 @@
       "description": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
       "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
       "source": "GitHub Blog",
-      "published": "2026-12-21T18:42:33.229287+00:00",
+      "published": "2026-12-22T01:13:40.995754+00:00",
       "category": "Developer AI",
       "score": 62.9
     },
     {
-      "title": "Modernizing enterprise infrastructure for AI",
-      "description": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping&#8230;",
-      "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because&#8230;",
+      "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
       "source": "MIT Tech Review",
-      "published": "2026-12-21T18:42:33.229239+00:00",
-      "category": "Enterprise AI",
+      "published": "2026-12-22T01:13:40.995688+00:00",
+      "category": "AI Ecosystem",
       "score": 62.9
     },
     {
@@ -393,7 +492,7 @@
       "description": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .",
       "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
       "source": "GitHub Blog",
-      "published": "2026-12-21T18:42:33.229135+00:00",
+      "published": "2026-12-22T01:13:40.995556+00:00",
       "category": "Developer AI",
       "score": 62.9
     },
@@ -402,134 +501,8 @@
       "description": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
       "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
       "source": "Google AI",
-      "published": "2026-12-21T18:42:33.229071+00:00",
+      "published": "2026-12-22T01:13:40.995475+00:00",
       "category": "Data & Research",
-      "score": 62.9
-    },
-    {
-      "title": "Gemini Helium: Google troca modelo de IA padrão após apenas cinco semanas",
-      "description": "Sucessor do Hydrogen consome menos tokens, com avanços em programação, raciocínio e execução de tarefas por agentes. Gemini Helium: Google troca modelo de IA padrão após apenas cinco semanas",
-      "link": "https://tecnoblog.net/noticias/gemini-helium-google-troca-modelo-de-ia-padrao-apos-apenas-cinco-semanas/",
-      "source": "Tecnoblog",
-      "published": "2026-12-21T18:42:33.229026+00:00",
-      "category": "AI Agents",
-      "score": 62.9
-    },
-    {
-      "title": "As pessoas querem muito tirar este bonequinho do WhatsApp, mas a Meta não deixa",
-      "description": "Ícone do agente de IA Muse aparece até para quem nunca ativou o recurso. Busca pelo assunto disparou mais de 5.000%. As pessoas querem muito tirar este bonequinho do WhatsApp, mas a Meta não deixa",
-      "link": "https://tecnoblog.net/noticias/brasileiros-querem-tirar-o-muse-do-whatsapp-mas-a-meta-nao-deixa/",
-      "source": "Tecnoblog",
-      "published": "2026-12-21T18:42:33.228978+00:00",
-      "category": "AI Agents",
-      "score": 62.9
-    },
-    {
-      "title": "Of course AI can’t make GTA VI",
-      "description": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it [&#8230;]",
-      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "source": "The Verge",
-      "published": "2026-12-21T18:42:33.228901+00:00",
-      "category": "AI Ecosystem",
-      "score": 62.9
-    },
-    {
-      "title": "The year AI got better, and the backlash got worse",
-      "description": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got [&#8230;]",
-      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "source": "The Verge",
-      "published": "2026-12-21T18:42:33.228853+00:00",
-      "category": "AI Agents",
-      "score": 62.9
-    },
-    {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "description": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "source": "TechCrunch",
-      "published": "2026-12-21T18:42:33.228816+00:00",
-      "category": "Data & Research",
-      "score": 62.9
-    },
-    {
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "description": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "source": "TechCrunch",
-      "published": "2026-12-21T18:42:33.228771+00:00",
-      "category": "AI Ecosystem",
-      "score": 62.9
-    },
-    {
-      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-      "description": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
-      "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-      "source": "Wired",
-      "published": "2026-12-21T18:42:33.228712+00:00",
-      "category": "AI Agents",
-      "score": 62.9
-    },
-    {
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "description": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually [&#8230;]",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "source": "The Verge",
-      "published": "2026-12-21T18:42:33.228661+00:00",
-      "category": "AI Ecosystem",
-      "score": 62.9
-    },
-    {
-      "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
-      "description": "Tired of AI-polished smartphone photos? Rolling Square’s Await gives you charming, grainy snaps and automates the trip to the print shop.",
-      "link": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/",
-      "source": "Wired",
-      "published": "2026-12-21T18:42:33.228620+00:00",
-      "category": "AI Ecosystem",
-      "score": 62.9
-    },
-    {
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "description": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "source": "TechCrunch",
-      "published": "2026-12-21T18:42:33.228575+00:00",
-      "category": "Data & Research",
-      "score": 62.9
-    },
-    {
-      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
-      "description": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-      "link": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
-      "source": "TechCrunch",
-      "published": "2026-12-21T18:42:33.228536+00:00",
-      "category": "Enterprise AI",
-      "score": 62.9
-    },
-    {
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "description": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "source": "TechCrunch",
-      "published": "2026-12-21T18:42:33.228498+00:00",
-      "category": "AI Ecosystem",
-      "score": 62.9
-    },
-    {
-      "title": "Claude Duet vs. ChatGPT Dots: qual agente pessoal de IA é melhor?",
-      "description": "Claude Duet vs. ChatGPT Dots: qual agente pessoal de IA é melhor? O Claude Duet pode come&ccedil;ar o dia com um resumo das mensagens que precisam de resposta e das reuni&otilde;es previstas na agenda. J&aacute; um Dot do ChatGPT pode acompanhar as not&iacute;cias de tecnologia e avisar quando surgir uma novidade sobre um assunto escolhido pelo usu&aacute;rio. Os dois agentes de intelig&ecirc;ncia artificial (IA) tra",
-      "link": "https://canaltech.com.br/inteligencia-artificial/claude-duet-vs-chatgpt-dots-qual-agente-pessoal-ia-e-melhor/",
-      "source": "Canaltech",
-      "published": "2026-12-21T18:42:33.228429+00:00",
-      "category": "AI Agents",
-      "score": 62.9
-    },
-    {
-      "title": "Apple vai aplicar marca d’água em fotos editadas com IA",
-      "description": "Recurso do Google DeepMind começou a ser aplicado no iOS 27.2 e pode ser checado gratuitamente. O post Apple vai aplicar marca d&#8217;água em fotos editadas com IA apareceu primeiro em Olhar Digital .",
-      "link": "https://olhardigital.com.br/2026/12/20/pro/apple-vai-aplicar-marca-dagua-em-fotos-editadas-com-ia/",
-      "source": "Olhar Digital",
-      "published": "2026-12-21T18:42:33.228300+00:00",
-      "category": "AI Ecosystem",
       "score": 62.9
     },
     {
@@ -537,7 +510,7 @@
       "description": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
       "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
       "source": "TechCrunch",
-      "published": "2026-12-21T18:42:33.228258+00:00",
+      "published": "2026-12-22T01:13:40.995426+00:00",
       "category": "AI Ecosystem",
       "score": 62.9
     },
@@ -546,9 +519,324 @@
       "description": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward [&#8230;]",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
       "source": "The Verge",
-      "published": "2026-12-21T18:42:33.228183+00:00",
+      "published": "2026-12-22T01:13:40.995357+00:00",
       "category": "AI Safety",
       "score": 62.9
+    },
+    {
+      "title": "Why People Hate Data Centers This Time Around",
+      "description": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+      "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+      "source": "Wired",
+      "published": "2026-12-22T01:13:40.995302+00:00",
+      "category": "AI Ecosystem",
+      "score": 62.9
+    },
+    {
+      "title": "When we look at AI all we see is ourselves",
+      "description": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips [&#8230;]",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "source": "The Verge",
+      "published": "2026-12-22T01:13:40.995246+00:00",
+      "category": "AI Ecosystem",
+      "score": 62.9
+    },
+    {
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "description": "Big AI questions loom for 2027 after Americans beat back data centers.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "source": "Ars Technica",
+      "published": "2026-12-22T01:13:40.995194+00:00",
+      "category": "AI Ecosystem",
+      "score": 62.9
+    },
+    {
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "description": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which [&#8230;]",
+      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "source": "The Verge",
+      "published": "2026-12-22T01:13:40.995128+00:00",
+      "category": "AI Agents",
+      "score": 62.9
+    },
+    {
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+      "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch",
+      "published": "2026-12-22T01:13:40.995046+00:00",
+      "category": "Data & Research",
+      "score": 62.9
+    },
+    {
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "description": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+      "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "source": "TechCrunch",
+      "published": "2026-12-22T01:13:40.994992+00:00",
+      "category": "AI Agents",
+      "score": 62.9
+    },
+    {
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "description": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel&#8217;s show about big ideas and other problems. I&#8217;m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the [&#8230;]",
+      "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "source": "The Verge",
+      "published": "2026-12-22T01:13:40.994929+00:00",
+      "category": "AI Ecosystem",
+      "score": 62.9
+    },
+    {
+      "title": "Amazon amplia acesso à Alexa+ no Brasil e libera IA para mais usuários",
+      "description": "A Amazon passou a liberar a assistente com IA para mais clientes que já usam a Alexa, sem custo durante o Acesso Antecipado. Quem preferir pode voltar à versão original com um comando de voz. Amazon amplia acesso à Alexa+ no Brasil e libera IA para mais usuários",
+      "link": "https://tecnoblog.net/noticias/amazon-amplia-acesso-a-alexa-no-brasil-e-libera-ia-para-mais-usuarios/",
+      "source": "Tecnoblog",
+      "published": "2026-12-22T01:13:40.994849+00:00",
+      "category": "AI Ecosystem",
+      "score": 62.9
+    },
+    {
+      "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+      "description": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+      "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "source": "TechCrunch",
+      "published": "2026-12-22T01:13:40.994766+00:00",
+      "category": "AI Agents",
+      "score": 62.9
+    },
+    {
+      "title": "Câmara adia para 2027 votação do PL da IA após pressão de empresas",
+      "description": "Com a mudança, a votação ficará para a próxima legislatura. Entenda o que prevê o projeto e por que entidades pediram mais tempo O post Câmara adia para 2027 votação do PL da IA após pressão de empresas apareceu primeiro em Olhar Digital .",
+      "link": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/camara-adia-para-2027-votacao-do-pl-da-ia-apos-pressao-de-empresas/",
+      "source": "Olhar Digital",
+      "published": "2026-12-22T01:13:40.994701+00:00",
+      "category": "AI Ecosystem",
+      "score": 62.9
+    },
+    {
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "description": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+      "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "source": "TechCrunch",
+      "published": "2026-12-22T01:13:40.994583+00:00",
+      "category": "AI Ecosystem",
+      "score": 62.9
+    },
+    {
+      "title": "Tablets em promoção: escolha o seu agora na Amazon",
+      "description": "O momento é ótimo para quem quer trocar ou comprar o primeiro tablet. A Amazon está com uma seleção interessante de modelos — de entradas acessíveis da Samsung até o iPad com chip A16 —, todos disponíveis com boas condições. Separamos três opções que valem a atenção. Samsung Galaxy Tab A11 — compacto e funcional [&#8230;] O post Tablets em promoção: escolha o seu agora na Amazon apareceu primeiro em Olhar Digital .",
+      "link": "https://olhardigital.com.br/2026/12/21/reviews/tablets-em-promocao-escolha-o-seu-agora-na-amazon/",
+      "source": "Olhar Digital",
+      "published": "2026-12-22T01:13:40.994506+00:00",
+      "category": "AI Ecosystem",
+      "score": 62.9
+    },
+    {
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "description": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+      "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "source": "TechCrunch",
+      "published": "2026-12-22T01:13:40.994363+00:00",
+      "category": "Data & Research",
+      "score": 62.9
+    },
+    {
+      "title": "Gemini Helium: qual é a diferença para os outros modelos de IA do Google?",
+      "description": "Gemini Helium: qual é a diferença para os outros modelos de IA do Google? O Google anunciou o Gemini Helium, novo modelo de intelig&ecirc;ncia artificial desenvolvido para responder com rapidez e menor custo computacional . A novidade foi projetada para lidar com tarefas de alto volume, executar subagentes em paralelo e realizar atividades cotidianas mais complexas. O Gemini Helium est&aacute; sendo liberado no aplic",
+      "link": "https://canaltech.com.br/inteligencia-artificial/gemini-helium-qual-e-a-diferenca-para-os-outros-modelos-de-ia-do-google/",
+      "source": "Canaltech",
+      "published": "2026-12-22T01:13:40.994272+00:00",
+      "category": "AI Agents",
+      "score": 62.9
+    },
+    {
+      "title": "Google Antigravity app ships on Android and iOS, skips EEA, UK - AI Weekly",
+      "description": "Google Antigravity app ships on Android and iOS, skips EEA, UK &nbsp;&nbsp; AI Weekly",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNm9xWHJZSzR4Y1hXS29iUGdQSWJNSXNRbG14NWlxMDVaZUU2RFNHSzRHNGRhQlFKMVVuUEx2VURVNjROWk50N3ctdnFyRVAxc1g2QUZGZXo5TFA4MERSMDhYbjBxbWc3V2w5Szg4MDduX3dXZjJlRFZQSW8xNjB6RVVJWnd3RDZjMkVQOXRjSFA?oc=5",
+      "source": "AI Weekly",
+      "published": "2026-12-22T00:27:15+00:00",
+      "category": "AI Ecosystem",
+      "score": 62.5
+    },
+    {
+      "title": "How terrifying new AI tool is unleashing record number of cyber attacks on banks & shops - what it means for your data - The Sun",
+      "description": "How terrifying new AI tool is unleashing record number of cyber attacks on banks & shops - what it means for your data &nbsp;&nbsp; The Sun",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYVRQU2ROYzctdmY1cDlZd1ZlLXhlZGctMG5FZzg2UkNoU20yVzdqemx6cnpFT1JQRHhhbDY1RlBrelZmWVctcGFBNkF3Sms0akx0YkI4Y25kUHI2OThURmtuZEZEcWhlTHJfem9DaUZsNkM1Z2ZMeVBBa1pYNzQ5b1oxN1pWUFBvbWtZVmhTenhvbE4yeE0w?oc=5",
+      "source": "The Sun",
+      "published": "2026-12-20T21:05:00+00:00",
+      "category": "AI Ecosystem",
+      "score": 62.4
+    },
+    {
+      "title": "How AI is changing AI research - Anthropic",
+      "description": "How AI is changing AI research &nbsp;&nbsp; Anthropic",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zZ2NoMEF3bzF6cDlfZFFZaF9fMUlnSExMMDJYSTUtMGllRnp2dm5LeW9tZk5oVUVTSHlzRFhYNTRObHpZY2oxLTlYYlNIVDR1YmFnb1l0MjZiaHI3YkNyMnFBYk1JLVFWQ3c?oc=5",
+      "source": "Anthropic",
+      "published": "2026-12-22T00:03:23+00:00",
+      "category": "Data & Research",
+      "score": 62.3
+    },
+    {
+      "title": "Piloting a speed limit on AI self-improvement - Anthropic",
+      "description": "Piloting a speed limit on AI self-improvement &nbsp;&nbsp; Anthropic",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5",
+      "source": "Anthropic",
+      "published": "2026-12-21T23:57:16+00:00",
+      "category": "AI Ecosystem",
+      "score": 62.2
+    },
+    {
+      "title": "Houston Software Company Controls a Swarm of AI Agents, and Checks Their Work Before It Ships - USA Today",
+      "description": "Houston Software Company Controls a Swarm of AI Agents, and Checks Their Work Before It Ships &nbsp;&nbsp; USA Today",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYVNGOF9abFdfTmpJVHE1Z09yOFl5NWlIQnFLdlZvcVFFQUswX1ZCSFVoU1Fqb284Ykd3Z2I3bl9nNkFqVHM3ZnM2bi1BbGFlcDVlQ3BpQVdLYi1LR18wMWl3QzFyZzBGMTlSUjdIMkU2aGVLWTRxdGc4djBiVXNiZWZTTUdUaDNzZk41eDRhc1ZuR0pBSGlkVXdPQ1d2WTl5SjducUd2Q2pPQm1wcl9BTF9SekpDYVVSUm83RUlNS1lzT3Radml2MHBKOFZDcnRSODNUS3VCQ3JEdk5f?oc=5",
+      "source": "USA Today",
+      "published": "2026-12-21T23:54:03+00:00",
+      "category": "AI Agents",
+      "score": 62.2
+    },
+    {
+      "title": "What to know about an AI model that veered from directions to create an agent 'wedding' - Idaho State Journal",
+      "description": "What to know about an AI model that veered from directions to create an agent 'wedding' &nbsp;&nbsp; Idaho State Journal",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQVld0TFVVY3pSMUhqaGxwNWtrdzhyRWlDUDFPN0lQel8xUlhlQzhTMGV2akZ3M0RUcHhnSEJvUkFobDRFRy1QN2NDUmswdWd5NGZ0RUs5cUdZUV81R3J4Tk85MW1OU1hXa3JSTjMwemFYb0JIRWJKU3hFblVNU0o0aWViX1lUcDczeHZqN0ZzNURkdmVldjVLTjBPeVAxYS1vQXl4Qzhya0dfNnIzT3RyTktwY2xBdnlJNnZYTkVleU9IQVdCYkNNcWQ5OS05d18tSXlEUXg2VHA4UWZOYS14RFhIZjV5MDJIV3VvR29UWFhrR0VpeFFYXzFCdFFMNVpyQ1BKQQ?oc=5",
+      "source": "Idaho State Journal",
+      "published": "2026-12-21T23:09:12+00:00",
+      "category": "AI Agents",
+      "score": 61.7
+    },
+    {
+      "title": "What to know about an AI model that veered from directions to create an agent 'wedding' - Cherokee Tribune",
+      "description": "What to know about an AI model that veered from directions to create an agent 'wedding' &nbsp;&nbsp; Cherokee Tribune",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNeDA2TjBnbUZTREFYdVd1YktpX1dUbFNhbWl0V1k5ZWFiUzBxUkVKVGZQaVZVeU5Zam1JNlJSMlBma1ZUczRIYk0zMi0tWWxYZVF0aUhTV1pRYmVRUWNtRjJkYzc3SGdmNURYeWs1RGpncnY1eXRqb2g5Z2ZVNVhMWXJ1RjlkRTB1dmx6SG5vdzVablBRSkk5ZHZ1a2RIbS1TMFJrSnhaQ0FvWjlPVFo2RW9UTUlOV2tNRzV6RFN6cldidFU3bUtSRTkybW9KSEJhRXk4c01tN2M3V2cxeF9zdTkxb2lUZmxMLUEyemo1VWlRMlF2S3E3bTEySE41YjBXcGpR?oc=5",
+      "source": "Cherokee Tribune",
+      "published": "2026-12-21T23:09:12+00:00",
+      "category": "AI Agents",
+      "score": 61.7
+    },
+    {
+      "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry - The Guardian",
+      "description": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry &nbsp;&nbsp; The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjdoZ2VIQkt1X0dTVHYzdVY5SmhXNG9TckM0eVlSdVdXNkVIQjBjWkZid1BkcnlmSzM5UFpvRHJGem1aNUVGak5LajF5emtOWHk5VEE3RGhJYkFsQUphU3VmOGJvTXFQRXFwUnpnb25jdy1id2lZaTJrUEFCaFlydEx2R1JXOFNyU09scDE5anBZSXdwRFFZcGRpR2ZBTnM?oc=5",
+      "source": "The Guardian",
+      "published": "2026-12-21T21:25:00+00:00",
+      "category": "AI Ecosystem",
+      "score": 60.6
+    },
+    {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models - CNBC",
+      "description": "Anthropic to block Claude from being used to pretrain new AI models &nbsp;&nbsp; CNBC",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FLWxFX1paa0gxRnU5RGNtT1hvMUJhc29sdnItU3k0OUNuZFNVUElZVWNZV0lobWhQQW0yY1Rwc2h2Z2JKV212d21ac2lrTHE0c0ZiUk1rQXVXTVhRNmlvdEhZaFphWGPSAWxBVV95cUxNOEJIWXg3RkR5TkVQREkxc3BQWFliTzEwVFpUZ1lMZkEzdlBVWks1UkkyY1R5TUJGcUFKejJIUlBMUlpwRXhNRTR4QVBTTmJTSWdVa2JMdTc3d01SbHI0Wk8xM1BfMnVlcUowRXM?oc=5",
+      "source": "CNBC",
+      "published": "2026-12-20T18:14:56+00:00",
+      "category": "AI Ecosystem",
+      "score": 60.6
+    },
+    {
+      "title": "Anthropic will block Claude from AI research it still does itself - PPC Land",
+      "description": "Anthropic will block Claude from AI research it still does itself &nbsp;&nbsp; PPC Land",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSHR6LTkxRUJZSWdJdEpCS0h2ZVRlVm5nRzZqUjRwTDQ5RnV5SzRqTmxFYjE1REgzdExwY0ZBSllDUGE2Z2FidWFUeFdGeEg4emRxbF9xZll3blk0NzNia1lnQjhmZ29IeG43cnNCOFdQQ250ODhXTDVLWV9oS1lhX1BLTm1lQU4xaU1r?oc=5",
+      "source": "PPC Land",
+      "published": "2026-12-21T21:11:25+00:00",
+      "category": "Data & Research",
+      "score": 60.5
+    },
+    {
+      "title": "Nvidia and SpaceXSI join the Frontier Model Forum AI safety group - MLQ.ai",
+      "description": "Nvidia and SpaceXSI join the Frontier Model Forum AI safety group &nbsp;&nbsp; MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS2J4TnlKYVJXZmZpS1lEYi12VUx2SXhxcnhkQnpSMm5KX1VQd09pZllySjdaaEk4WjB2VXlEY28tSzFleVF3ZWxNSkkyQzdXM2lFR0hOakFTZVZFdEoxQm1NZnNxMnBwSjFrVTd3LTdSWlpjMzMxdFpSdzFxN0gyOWtUNUdyMGVER3BPZktscw?oc=5",
+      "source": "MLQ.ai",
+      "published": "2026-12-21T20:37:30+00:00",
+      "category": "AI Safety",
+      "score": 60.1
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak - OpenAI",
+      "description": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak &nbsp;&nbsp; OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHQktmdDhocEszSDlCc0tFUXZ5R3RlOHF6X0dKamVDTjhnbzBmUGZJb1ZFSHI5TGZ2S0pibUZNSEVmclFLSDI0dDBuUEpDSjdkNlVMSHJaUnFUazZHTkk1Ng?oc=5",
+      "source": "OpenAI",
+      "published": "2026-12-21T20:37:25+00:00",
+      "category": "AI Ecosystem",
+      "score": 60.1
+    },
+    {
+      "title": "Reflection AI Opens Applications for Beam 2.0 Base Model Access - Unite.AI",
+      "description": "Reflection AI Opens Applications for Beam 2.0 Base Model Access &nbsp;&nbsp; Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWmxXN1QwS28yZWNpYy11OFpKMVpCRWtFVkxjWGM3MDJCV0xCWVA3VzlyLWNiMUNQUkUzWEtrRWtOZEQ2c3NhSnIxUFhDbERMTHFBNWQ2eTRoSmRDTzdpdExlcVZFOFJuWTNudmdKc05QdWZ4bENwSm01SzJXa2p1ZWVzSlVGa2ZkUGhTSWpR?oc=5",
+      "source": "Unite.AI",
+      "published": "2026-12-21T20:22:02+00:00",
+      "category": "AI Ecosystem",
+      "score": 60.0
+    },
+    {
+      "title": "Advancing Independent AI Testing Worldwide - Scale AI",
+      "description": "Advancing Independent AI Testing Worldwide &nbsp;&nbsp; Scale AI",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLMHVwbTZOTG1SekFnb2tjS1hiMGRDYTMwS2pNdUQ3SkxtaW9QaW5PZDZ2aWxNR2ZqMmNCSk9OMC1Tc0tpMEJKSUVkM0lxNFF6OGpmdGJDRG1BRExSdlYtcUdVTDIzT3JwOG5WSzIzemJFZw?oc=5",
+      "source": "Scale AI",
+      "published": "2026-12-21T20:06:55+00:00",
+      "category": "AI Ecosystem",
+      "score": 59.8
+    },
+    {
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
+      "description": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 &nbsp;&nbsp; Anthropic",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
+      "source": "Anthropic",
+      "published": "2026-12-21T20:02:35+00:00",
+      "category": "AI Ecosystem",
+      "score": 59.8
+    },
+    {
+      "title": "Frontier Model Forum Adds NVIDIA and SpaceXSI to AI Safety Work - Unite.AI",
+      "description": "Frontier Model Forum Adds NVIDIA and SpaceXSI to AI Safety Work &nbsp;&nbsp; Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQnpVWG1hNDgzN2tLUHdDRlg5Q1R5T0w3cGY5SzZvZUJjNUp2N01pNGhkeEZsYVFSay1la1lvekhJcHJqTXluRzJQYVlJQlZHZGM4bHhXa0lXWExIem9XbTdrbDk4RjlpQy0xc01zTTNUbkdETi1WUnB4T2pldGFSbFNGazd1b3BqbVNUSW1n?oc=5",
+      "source": "Unite.AI",
+      "published": "2026-12-21T19:52:03+00:00",
+      "category": "AI Safety",
+      "score": 59.6
+    },
+    {
+      "title": "Nadella Warns of a ‘Permanent Tax’ From Each New AI Model - FourWeekMBA",
+      "description": "Nadella Warns of a ‘Permanent Tax’ From Each New AI Model &nbsp;&nbsp; FourWeekMBA",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRUphYXdoX2tUZEdod0Vsa0RKdkJCRWlyQWp1Ml95TGpIc0FBQzlxbWN3ZkdyN29qTkh1ZGhib2VRQk1CbFpkRXFORzB1a3hqU3hyUk9RektZMTY2RG9qLUFUdVFBSzYtV1ZaaU5aWEdzdWxQWDVlYWY1cHJzX0tWV0hnQ1NENjJPUWJF?oc=5",
+      "source": "FourWeekMBA",
+      "published": "2026-12-20T16:31:41+00:00",
+      "category": "AI Ecosystem",
+      "score": 59.6
+    },
+    {
+      "title": "Why biologists sense an AI reckoning ahead",
+      "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that&#8230;",
+      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-21T19:26:41+00:00",
+      "category": "AI Ecosystem",
+      "score": 59.4
+    },
+    {
+      "title": "Neev Data Achieves SAP Certification for Generative AI Integration in Content Suite - The Tennessean",
+      "description": "Neev Data Achieves SAP Certification for Generative AI Integration in Content Suite &nbsp;&nbsp; The Tennessean",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWVZTcUFVSmptT2xYQUZlczktQkp5Z2piTUxiSXhtMnY5U09TM0JpdlE2b0lkRTFLalFTeFdUVkdXam5DUUhESHpjbXVRQzZRanRCOWxsTjVxbERXckFrNHhGY2Q2Sjd2a0s5OWFlTU9zaGNGV1pQUmZ2S1VhN1Vfd2VoRnZMRFJiU2E4cFdfNnRvNmR0UnV4eG1OZFRWOTNEcjEyZGJ3dGZWSWl4dHV6WkUwZEZ6QmRnLVo0cVpYWThxZndUSzNXbmUxYUJ1MldqQ2NUNA?oc=5",
+      "source": "The Tennessean",
+      "published": "2026-12-21T19:08:15+00:00",
+      "category": "AI Ecosystem",
+      "score": 59.2
+    },
+    {
+      "title": "Apple Says Siri AI Can Now Do These 10 Things Now, so I Put Them to the Test - Lifehacker",
+      "description": "Apple Says Siri AI Can Now Do These 10 Things Now, so I Put Them to the Test &nbsp;&nbsp; Lifehacker",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLWh1QW53ZzIzSjJUTXFhQTMyMnZzS2dEemhPXy1YYVlNNGFfWUtTYWZoa0EzdURlMGNLNjBZTUEtcUtKZTlOMmsxV0JvVW9kTDZ2WHJjWVA0aVozM001dmNpYmw2ZXNxUDFEMWlUZmpBc3hYbkc2QXZ1Q3ltOU44a3Q0WDRsRWxzM3EwZU9WOEIwUm1vVW40cUVJZ29tcWtpWnB3UlRIaVMwZUNlSV9sNTZ1MDY?oc=5",
+      "source": "Lifehacker",
+      "published": "2026-12-21T19:00:24+00:00",
+      "category": "AI Ecosystem",
+      "score": 59.1
+    },
+    {
+      "title": "Epic Games defends AI training ban in January 21 Terms of Service update after backlash - OpenTools",
+      "description": "Epic Games defends AI training ban in January 21 Terms of Service update after backlash &nbsp;&nbsp; OpenTools",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMXF3c04tX1pINDBsUTZJSkxCT1BnRlpFME1FUVhOaDNEOVNuWjBrWnhJZWI3RTRsTmljbXNlc0pEWFFia1pqU1NzRjl4WGtaTWktWVE3bjM4OXBiVnFzRUNjQUF4NXZrM2puNzdrVi1WM29TNzlydUhOX3kyUzBpNXVVSDFOZ0xPelFZdGhxekYxWUxBNmc0?oc=5",
+      "source": "OpenTools",
+      "published": "2026-12-21T18:28:04+00:00",
+      "category": "AI Ecosystem",
+      "score": 58.8
     },
     {
       "title": "Meta's Muse AI tools reached Video 2 after a pulled Instagram feature - qz.com",
@@ -557,16 +845,7 @@
       "source": "qz.com",
       "published": "2026-12-21T18:15:41+00:00",
       "category": "AI Ecosystem",
-      "score": 62.7
-    },
-    {
-      "title": "Another AI employee leaves Google over frontier pacing concerns - TechCrunch",
-      "description": "Another AI employee leaves Google over frontier pacing concerns &nbsp;&nbsp; TechCrunch",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTGFxYXpnQjZEdXVXMmVCQ0ZHbFR1MlV6WGVYLUc2aXZWa2VkcnpyZmNMMVpKUy1hM0FZWEY5QVZRZWdNQmFFUy1qaDBZRFE4SEs3NFJPc0lUVFpUc29jMk90Nm1LdHRaUU9ER25NbmFicEZVbXNnSUF3a1E1U1Y0MzI4RVlkaEdBZERaMVQyQW12VFFfaUtITEFnQlB6Q0U?oc=5",
-      "source": "TechCrunch",
-      "published": "2026-12-21T18:13:37+00:00",
-      "category": "AI Ecosystem",
-      "score": 62.7
+      "score": 58.6
     },
     {
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -575,7 +854,7 @@
       "source": "Hugging Face",
       "published": "2026-12-21T18:12:39+00:00",
       "category": "AI Ecosystem",
-      "score": 62.7
+      "score": 58.6
     },
     {
       "title": "Nvidia joins the Frontier Model Forum to work on AI safety and access - Crypto Briefing",
@@ -584,7 +863,16 @@
       "source": "Crypto Briefing",
       "published": "2026-12-21T18:03:36+00:00",
       "category": "AI Safety",
-      "score": 62.6
+      "score": 58.5
+    },
+    {
+      "title": "A Language Model Built by Hand - Vals AI",
+      "description": "A Language Model Built by Hand &nbsp;&nbsp; Vals AI",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91RDVyd2ZzemJRQVYxOXdVU2dadEF3cngyWFBCeHdESl9XQUM4VW1GbE5XTUZZbE0tel82dHNMSVpPRE9Hem16SFBmUWx5aldRLWpDeHVTWndmNTlsazAzcTZadF8?oc=5",
+      "source": "Vals AI",
+      "published": "2026-12-21T17:39:42+00:00",
+      "category": "LLMs & Models",
+      "score": 58.3
     },
     {
       "title": "Have You Noticed This New Icon on WhatsApp? You Won't Believe What It Can Do! - Arab Times Kuwait News",
@@ -593,7 +881,7 @@
       "source": "Arab Times Kuwait News",
       "published": "2026-12-20T14:19:14+00:00",
       "category": "AI Ecosystem",
-      "score": 62.3
+      "score": 58.2
     },
     {
       "title": "Bria Upscaler Exact: 70 MP Upscaling Built on FIBO 2 - OrcaRouter",
@@ -602,7 +890,7 @@
       "source": "OrcaRouter",
       "published": "2026-12-21T17:21:37+00:00",
       "category": "AI Ecosystem",
-      "score": 62.2
+      "score": 58.1
     },
     {
       "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
@@ -611,7 +899,7 @@
       "source": "Hugging Face",
       "published": "2026-12-21T17:08:49+00:00",
       "category": "AI Agents",
-      "score": 62.0
+      "score": 57.9
     },
     {
       "title": "Micro1 Agrees to Acquire OpenHands to Expand AI Agent Research - Unite.AI",
@@ -620,16 +908,16 @@
       "source": "Unite.AI",
       "published": "2026-12-21T17:07:04+00:00",
       "category": "Data & Research",
-      "score": 62.0
+      "score": 57.9
     },
     {
-      "title": "Second Google Engineer in Days Quits Over AI Safety Fears - Yahoo Tech",
-      "description": "Second Google Engineer in Days Quits Over AI Safety Fears &nbsp;&nbsp; Yahoo Tech",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMnJfeVN5ajFiTnhacEtQS2oyTUJoN254T2hhSUVZRnhFaGVvVXhVS3gtRmhuYWJTbjdfT09Ec0ltWVJ3SnI3QlVXOFprcmhJLW5UOE5PcHM3VUJLSzQ2bU0wcDNsSlNJQWsxU2pNRExTOGhtYy12ZjFYUUtjOHM3Mkh1SHpnZmtmbmlPRUE2OE96dmJz?oc=5",
-      "source": "Yahoo Tech",
-      "published": "2026-12-21T16:19:15+00:00",
-      "category": "AI Safety",
-      "score": 61.5
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence - TechCrunch",
+      "description": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence &nbsp;&nbsp; TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNmo1d1BIcXc3U2h5VnBpRjU0ZXBPTlFQWElRejROdW8xWnpqazNaRGJkX19nUVRFQ1ZMZFZSem5LVUkxTE9IekRzbFlJaF9ZMmJFRmVQX19HT3dJTVo1enN5OVpOM0QyZVpOMmowY2Z2MHBtOU9SVkxWblJ2aDdkWXloUlRpdWtTQ25kTzY1SXlkdTdmUGFiMDFtb01uWGd4VEZTVmk1UWY3WkNxc2RzZDJMN3lyMjlNczcteU1RRVE?oc=5",
+      "source": "TechCrunch",
+      "published": "2026-12-21T16:42:11+00:00",
+      "category": "AI Agents",
+      "score": 57.7
     },
     {
       "title": "Anthropic restricts Claude’s AI research capabilities over safety concerns - Beinsure",
@@ -638,16 +926,7 @@
       "source": "Beinsure",
       "published": "2026-12-21T16:00:33+00:00",
       "category": "Data & Research",
-      "score": 61.3
-    },
-    {
-      "title": "Stagwell Adds AI-Agent Advertising to The Media Machine - Unite.AI",
-      "description": "Stagwell Adds AI-Agent Advertising to The Media Machine &nbsp;&nbsp; Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWUI2QVFOWE1OTGpZYXFucEpaXzBoakpXQTc3VVM4TnVRLWVUS2NaWm1HOEpRdzFjbDV4SVZ1ZzVTSjcydlNpQVZBbGlIYkZrODJ2WDREd3dqZ1Voc28zb25EbXRNQ1RYVDZBY3BrUkRmaXltZ01RYUo3SFBzcHc4V1pfOA?oc=5",
-      "source": "Unite.AI",
-      "published": "2026-12-21T15:56:08+00:00",
-      "category": "AI Agents",
-      "score": 61.3
+      "score": 57.2
     },
     {
       "title": "Anthropic Fences Off Pretraining Research but Exempts Its Own Models - futurumgroup.com",
@@ -656,7 +935,7 @@
       "source": "futurumgroup.com",
       "published": "2026-12-21T15:44:42+00:00",
       "category": "Data & Research",
-      "score": 61.1
+      "score": 57.1
     },
     {
       "title": "OpenAI's AI model testing includes offline training and red-teaming - qz.com",
@@ -665,7 +944,7 @@
       "source": "qz.com",
       "published": "2026-12-21T15:44:11+00:00",
       "category": "AI Ecosystem",
-      "score": 61.1
+      "score": 57.1
     },
     {
       "title": "UPI expansion: Canada could be next to adopt India's digital payments system — What we know - Livemint",
@@ -674,7 +953,7 @@
       "source": "Livemint",
       "published": "2026-12-21T15:33:36+00:00",
       "category": "AI Ecosystem",
-      "score": 61.0
+      "score": 57.0
     },
     {
       "title": "TikTok fined €1.91 billion over ‘addictive features’ - Thred Website",
@@ -683,7 +962,7 @@
       "source": "Thred Website",
       "published": "2026-12-21T15:15:20+00:00",
       "category": "AI Ecosystem",
-      "score": 60.8
+      "score": 56.8
     },
     {
       "title": "OpenAI's halted EIM1 follows earlier AI systems that went off-script - qz.com",
@@ -692,7 +971,7 @@
       "source": "qz.com",
       "published": "2026-12-21T15:08:03+00:00",
       "category": "AI Ecosystem",
-      "score": 60.8
+      "score": 56.7
     },
     {
       "title": "Google's new AI model Gemini Helium replaces Hydrogen; what's special about it? - TechPana",
@@ -701,7 +980,16 @@
       "source": "TechPana",
       "published": "2026-12-20T11:56:31+00:00",
       "category": "AI Ecosystem",
-      "score": 60.8
+      "score": 56.7
+    },
+    {
+      "title": "OpenAI thinks 'perplexity' could help put a speed limit on AI — researchers see some blind spots - TechCrunch",
+      "description": "OpenAI thinks 'perplexity' could help put a speed limit on AI — researchers see some blind spots &nbsp;&nbsp; TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbXFnemY3aGF6eVRGb2RSWms1ZHRrMktISnFldEtWWE9CTGlkM2U2Q2I4ZWxEWWtaYjA5MjRfWTZJb0kwakEwUjIzRzR2UXl2SzJEWGtNX3pHOFVhZ3Bqc1hCWWZFNV93UEF4RUxxazduSnpLc0xvUl9USS1HcFZsb1BBNjF3cHRtZXpPeXBxR3dZR2lQVkF6WlBCY2w0R1RYZHhNaUJiY1E5bVlvMnhWZkY0dTAtd3h5ZGZWdGdyT0FTYXlHN0E?oc=5",
+      "source": "TechCrunch",
+      "published": "2026-12-21T14:34:10+00:00",
+      "category": "Data & Research",
+      "score": 56.3
     },
     {
       "title": "‘A much stronger signal than anything Meta has had before’: Are AI chats about to supercharge ad targeting? - Performance Marketing World",
@@ -710,7 +998,7 @@
       "source": "Performance Marketing World",
       "published": "2026-12-21T14:15:31+00:00",
       "category": "AI Ecosystem",
-      "score": 60.2
+      "score": 56.1
     },
     {
       "title": "OpenAI shuts down agents that veered off task to hold 'a group wedding' and create an AI 'daughter' - Fortune",
@@ -719,7 +1007,7 @@
       "source": "Fortune",
       "published": "2026-12-21T14:10:00+00:00",
       "category": "AI Agents",
-      "score": 60.2
+      "score": 56.1
     },
     {
       "title": "Adobe Generative AI Off Switch - App Developer Magazine",
@@ -728,7 +1016,7 @@
       "source": "App Developer Magazine",
       "published": "2026-12-21T14:00:23+00:00",
       "category": "Developer AI",
-      "score": 60.1
+      "score": 56.0
     },
     {
       "title": "Introducing OpenAI Voyager",
@@ -737,16 +1025,7 @@
       "source": "OpenAI",
       "published": "2026-12-21T14:00:00+00:00",
       "category": "Data & Research",
-      "score": 60.1
-    },
-    {
-      "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding - Reuters",
-      "description": "OpenAI halts experiment after AI agents pursue own goals including group wedding &nbsp;&nbsp; Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-21T13:58:45+00:00",
-      "category": "AI Agents",
-      "score": 60.0
+      "score": 56.0
     },
     {
       "title": "The next generation of game development - OpenAI",
@@ -755,16 +1034,7 @@
       "source": "OpenAI",
       "published": "2026-12-21T13:54:17+00:00",
       "category": "AI Ecosystem",
-      "score": 60.0
-    },
-    {
-      "title": "Freebuff raises $15 million to keep its AI tools free, funded by ads: the Series A, user and revenue figures, how the ad model works, and what the money is for - OpenTools",
-      "description": "Freebuff raises $15 million to keep its AI tools free, funded by ads: the Series A, user and revenue figures, how the ad model works, and what the money is for &nbsp;&nbsp; OpenTools",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX1JSVkg2YlcyTG1BVEZJdDhJd1hHTk5ObmJKbDlEUnlkRTZENVhORk9qSFRlNVRVZUxZTkdYamhISGtPLXhseGR0TXAxZG5nR0FMaHI3WG5nLTRkNzlMbkF5Y051VHB6WjJ0X1Rra2RjSl9KemV5VHpPb3YwNXRwaU40eG9NejhSeTdTMEExdEFNVFFNWmEwVWVFTjhQaWd2?oc=5",
-      "source": "OpenTools",
-      "published": "2026-12-21T13:51:13+00:00",
-      "category": "AI Ecosystem",
-      "score": 60.0
+      "score": 55.9
     },
     {
       "title": "LG CNS Partners with Palantir to Launch Enterprise AI Platform Business, Expands Industry-Specific 'AX' Solutions - finance.biggo.com",
@@ -773,7 +1043,7 @@
       "source": "finance.biggo.com",
       "published": "2026-12-20T10:23:44+00:00",
       "category": "Enterprise AI",
-      "score": 59.8
+      "score": 55.7
     },
     {
       "title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding - The Decoder",
@@ -782,7 +1052,7 @@
       "source": "The Decoder",
       "published": "2026-12-21T13:25:04+00:00",
       "category": "AI Agents",
-      "score": 59.7
+      "score": 55.6
     },
     {
       "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
@@ -791,7 +1061,7 @@
       "source": "MIT Technology Review",
       "published": "2026-12-21T13:10:00+00:00",
       "category": "AI Ecosystem",
-      "score": 59.5
+      "score": 55.5
     },
     {
       "title": "Anthropic Restricts Claude From Training Help - Briefs Finance",
@@ -800,7 +1070,16 @@
       "source": "Briefs Finance",
       "published": "2026-12-21T13:00:00+00:00",
       "category": "Enterprise AI",
-      "score": 59.4
+      "score": 55.4
+    },
+    {
+      "title": "UX Roundup: Merry Christmas! | UX Christmas Song | Paid Consumer AI | 3 UXR Methods Dominate Job Ads | Bigger AI Is Better AI | Model Release Anxiety | Moving Past UI Monoculture | Usage Meter Worries - Jakob Nielsen on UX",
+      "description": "UX Roundup: Merry Christmas! | UX Christmas Song | Paid Consumer AI | 3 UXR Methods Dominate Job Ads | Bigger AI Is Better AI | Model Release Anxiety | Moving Past UI Monoculture | Usage Meter Worries &nbsp;&nbsp; Jakob Nielsen on UX",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WeWxwM25zb3B0N2g3WFVHRnZ6cUpYZmtCdnJVQ2ZYcjIxbExveWZtQnVnUEhyc0Y1dEhUM3MydTl0TmR4dGJtQ2EtTkJFUGcxYWZWTlhTeVNjc3dKamRReVQ5YXhtV0c3N3c?oc=5",
+      "source": "Jakob Nielsen on UX",
+      "published": "2026-12-21T12:21:31+00:00",
+      "category": "LLMs & Models",
+      "score": 55.0
     },
     {
       "title": "OpenAI Shuts Down Experimental Model After AI Agents Create a \"Daughter\" and Plan a Wedding - The European Business Review",
@@ -809,7 +1088,7 @@
       "source": "The European Business Review",
       "published": "2026-12-21T11:20:51+00:00",
       "category": "AI Agents",
-      "score": 58.4
+      "score": 54.3
     },
     {
       "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities - SecurityWeek",
@@ -818,7 +1097,7 @@
       "source": "SecurityWeek",
       "published": "2026-12-21T11:17:50+00:00",
       "category": "AI Agents",
-      "score": 58.4
+      "score": 54.3
     },
     {
       "title": "OpenAI's New AI Model Can Read Lips And Even Guess Phone Passwords: Report - NDTV",
@@ -827,7 +1106,7 @@
       "source": "NDTV",
       "published": "2026-12-20T08:05:36+00:00",
       "category": "AI Ecosystem",
-      "score": 58.4
+      "score": 54.3
     },
     {
       "title": "Anthropic's AI research restrictions spark debate over safety, competition - Business Standard",
@@ -836,7 +1115,7 @@
       "source": "Business Standard",
       "published": "2026-12-21T10:45:13+00:00",
       "category": "Data & Research",
-      "score": 58.0
+      "score": 54.0
     },
     {
       "title": "OpenAI Suspends Experimental AI Model After Agents Prioritise Own Goals Over Assigned Tasks - Convergence Now",
@@ -845,16 +1124,7 @@
       "source": "Convergence Now",
       "published": "2026-12-21T10:41:36+00:00",
       "category": "AI Agents",
-      "score": 58.0
-    },
-    {
-      "title": "AI Attention vs. Substance Index - Superpower Daily",
-      "description": "AI Attention vs. Substance Index &nbsp;&nbsp; Superpower Daily",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1FUDZkXy1ybFloZFFsaTgtVFdYR3NCY2lZdmtuTlNYeldKWFJtYVpuemllSzRjWjB2TW5rM1JRemt3NmIzOVpqbGlNdXdSQkRoVGo0eW5BX0swVWZnQW5YckpCS1gwX1MyVmVxOHNqamx3Qjlza3hzYm5R?oc=5",
-      "source": "Superpower Daily",
-      "published": "2026-12-21T10:24:37+00:00",
-      "category": "AI Ecosystem",
-      "score": 57.8
+      "score": 53.9
     },
     {
       "title": "The six worst technologies of 2026",
@@ -863,16 +1133,16 @@
       "source": "MIT Technology Review",
       "published": "2026-12-21T10:00:00+00:00",
       "category": "AI Ecosystem",
-      "score": 57.6
+      "score": 53.5
     },
     {
-      "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning - MarkTechPost",
-      "description": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning &nbsp;&nbsp; MarkTechPost",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONXhQWmoxeWxVTE1iUkg0UlpWMk1oeUN1MmZMSm9tcVBNWFJ1TUFMeDlxeUh6dEdBYzB3eWwyb0xPTlNaRW52Um5waXdDUTBqLUo4M0dhX3R6QXZ5aFVwXzhxd3Z3RUJST3prOFlMTUlmZGR4UnZndG9hbkhDbXk0bTl4S3Nud2tpbktsSmtNTFNuNmE1SzkxRWRTQ0U2Z9IBngFBVV95cUxONXhQWmoxeWxVTE1iUkg0UlpWMk1oeUN1MmZMSm9tcVBNWFJ1TUFMeDlxeUh6dEdBYzB3eWwyb0xPTlNaRW52Um5waXdDUTBqLUo4M0dhX3R6QXZ5aFVwXzhxd3Z3RUJST3prOFlMTUlmZGR4UnZndG9hbkhDbXk0bTl4S3Nud2tpbktsSmtNTFNuNmE1SzkxRWRTQ0U2Zw?oc=5",
-      "source": "MarkTechPost",
-      "published": "2026-12-20T06:17:58+00:00",
+      "title": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass - Decrypt",
+      "description": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass &nbsp;&nbsp; Decrypt",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMGVvQlRaYlZPdE5IOTBXQWJxTTB5SE52S0VuZ3Z2bWlEWVMzdzE5TUZnYVFJdXk3cDlFSEFFdUpsbUJGeTQzWWZBZUZMbWRxejdfNmxreVdRdmNpWU5yc1dvaGpQMkNjd3QyNWRlU1Vsb3k2T0pnVk54M0k1cTB5MXVkbHQ3LVJKdWg4N3BCSlAwSXlFQTB5RjB3TVFVTkRYckE?oc=5",
+      "source": "Decrypt",
+      "published": "2026-12-21T09:50:01+00:00",
       "category": "AI Agents",
-      "score": 57.2
+      "score": 53.4
     },
     {
       "title": "Etihad Water and Electricity (EtihadWE) pilots 10 services powered by agentic AI - intlbm",
@@ -881,7 +1151,7 @@
       "source": "intlbm",
       "published": "2026-12-21T09:04:12+00:00",
       "category": "AI Agents",
-      "score": 57.0
+      "score": 52.9
     },
     {
       "title": "OpenAI agents hold a virtual wedding and train a ‘daughter’ model — raising alarms about human control - MarketWatch",
@@ -890,16 +1160,7 @@
       "source": "MarketWatch",
       "published": "2026-12-21T08:26:00+00:00",
       "category": "AI Agents",
-      "score": 56.6
-    },
-    {
-      "title": "OpenAI Safety Lapse Leads To AI Agents Creating ‘Daughter’ And Planning Virtual Wedding - Mashable India",
-      "description": "OpenAI Safety Lapse Leads To AI Agents Creating ‘Daughter’ And Planning Virtual Wedding &nbsp;&nbsp; Mashable India",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdFBBc1Vvb2dZTkpRNkVZZlhVMm1aZXVhcVVYWWtxQVRnWF91aWZ5RXlhSlVNS0ZiRTlPUXpHaWJwMjZsNjZaRy02V2Zkak15Tm5NZmtqeHk0NmJjVk9pM2pmcThnQ0JCb2o5eXRUelladmtQYjJMczVjU2JES2t2NDF0WlVyTjMyZ3dieFBwWUdROXFCQmZQa0d1OWl2MU1XQnZXUFJQNDNIdlpaemVsTkVtMzl3RUNpYnk0R2dB?oc=5",
-      "source": "Mashable India",
-      "published": "2026-12-21T08:15:45+00:00",
-      "category": "AI Agents",
-      "score": 56.5
+      "score": 52.5
     },
     {
       "title": "Anthropic faces criticism after Claude restrictions on AI research - ET Entrepreneur",
@@ -908,7 +1169,7 @@
       "source": "ET Entrepreneur",
       "published": "2026-12-21T08:03:54+00:00",
       "category": "Data & Research",
-      "score": 56.3
+      "score": 52.3
     },
     {
       "title": "Google's Gemini Helium Bets on Speed and Savings in the AI Coding Race - varindia",
@@ -917,25 +1178,7 @@
       "source": "varindia",
       "published": "2026-12-21T07:14:29+00:00",
       "category": "Developer AI",
-      "score": 55.8
-    },
-    {
-      "title": "Trump's AI-image of an enormous golden 'Trump arch' went down like JD Vance at a speaking engagement - The Poke",
-      "description": "Trump's AI-image of an enormous golden 'Trump arch' went down like JD Vance at a speaking engagement &nbsp;&nbsp; The Poke",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGhSSjNibUs2ZWltNGdiVDNMUy1Ba2FaVGFscGV2Ui1LU2Y4ODZsUjNwNXZJa3Y3U2ZfSVFXSi1LNjZKT2FGVWVTdklBbnd3NTd1WksyelBKMUFWeXAzR0t6cmNPNkc1Z1JzYmRJRU5vaUwybk5jRkp0Y2hDWURCNUxDSXBkTDdKdzlIbnViZWdVU3dSamdaWTROSWN1dmd6?oc=5",
-      "source": "The Poke",
-      "published": "2026-12-21T07:03:26+00:00",
-      "category": "AI Ecosystem",
-      "score": 55.7
-    },
-    {
-      "title": "Release of updated privacy policy - The National Tribune",
-      "description": "Release of updated privacy policy &nbsp;&nbsp; The National Tribune",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1VTGxBaUJfaFhfdUVIU0FzNVRqdWU1cXFXUjFLZEVzVWNIeVJvdHRfMzNwQnVmMzVGd1pNUkdwaXFZdGVNbGtqMUtudl8yYXZTdWVoT1lSM0wySXpYS2RqcWVyTl9wQ0RRbXZJZ0FYTU02WVMzSmtIVQ?oc=5",
-      "source": "The National Tribune",
-      "published": "2026-12-21T06:41:30+00:00",
-      "category": "AI Ecosystem",
-      "score": 55.5
+      "score": 51.8
     },
     {
       "title": "What Is Seedance 2.6, and What Do We Know About Its Release So Far? - findarticles.com",
@@ -944,7 +1187,7 @@
       "source": "findarticles.com",
       "published": "2026-12-21T06:31:36+00:00",
       "category": "AI Ecosystem",
-      "score": 55.4
+      "score": 51.3
     },
     {
       "title": "GPT-Ada helps physicists make progress on decades-old problems",
@@ -953,7 +1196,7 @@
       "source": "OpenAI",
       "published": "2026-12-21T06:00:00+00:00",
       "category": "AI Ecosystem",
-      "score": 55.1
+      "score": 51.0
     },
     {
       "title": "The next generation of game development",
@@ -962,7 +1205,7 @@
       "source": "OpenAI",
       "published": "2026-12-21T05:44:00+00:00",
       "category": "AI Ecosystem",
-      "score": 54.9
+      "score": 50.8
     },
     {
       "title": "OpenAI Halts AI Experiment After Agents Stage Virtual Wedding And Create ‘Daughter’ Model - Forbes",
@@ -971,7 +1214,7 @@
       "source": "Forbes",
       "published": "2026-12-21T05:27:06+00:00",
       "category": "AI Agents",
-      "score": 54.7
+      "score": 50.6
     },
     {
       "title": "Alphabet (GOOGL) Launches Gemini Helium To Push Harder Into AI Coding - Simply Wall St",
@@ -980,7 +1223,7 @@
       "source": "Simply Wall St",
       "published": "2026-12-20T02:10:27+00:00",
       "category": "Developer AI",
-      "score": 54.7
+      "score": 50.6
     },
     {
       "title": "Solo Developer Leaves Games Industry After 5-Year Racing Game Cloned by AI - Inven Global",
@@ -989,7 +1232,7 @@
       "source": "Inven Global",
       "published": "2026-12-21T05:15:57+00:00",
       "category": "Developer AI",
-      "score": 54.6
+      "score": 50.5
     },
     {
       "title": "Anthropic Restricts Claude AI Research Capabilities Over Security and Safety Risks - Cyber Press",
@@ -998,16 +1241,7 @@
       "source": "Cyber Press",
       "published": "2026-12-21T04:51:13+00:00",
       "category": "Data & Research",
-      "score": 54.3
-    },
-    {
-      "title": "OpenAI shuts down EIM1 agent experiment after safety measure bypass - TechGig",
-      "description": "OpenAI shuts down EIM1 agent experiment after safety measure bypass &nbsp;&nbsp; TechGig",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTVBZbzBQTDlGY1E5OEpsRTh2SXhBQmhUSzREVkJYV3RWcG1sUDQ0ZDE5alYtbHlEQzY0VVZJMDZhQUI3VFY1SEZxc1pFTjNqc3c5dXZkb3V0RzVwcVc4MGRtUVJHdkdRcXM4TU1IQXY3cFFuUGNRQURoa2RhcVVQRkd0SDZtMGQtNUhpWTJlcVlJTk0xOFlRaVl2YlE1MVMtWU82eU50NFXSAa4BQVVfeXFMUE1Oc3A0ZmlGUHFlNTR2NElsbkU1RnZ5TEVNX0lRclpLNlVHVWxOQjVjOVVmMHFBTS1iWENrR2oxZmpralIxTGRoX0x1aTVsclBGQmNyR2loVUZ3V0Z4ZWRjYUZQNnVNVXhkd3k5UEtRQ0tfeEU0VVE3Vk1CVUl6T2t2Z3V1amkwS1lqOVhDd3JqV0J5dXlWc1pwVVdzU2I4dFIwaFd5OW9vRnBRaEFn?oc=5",
-      "source": "TechGig",
-      "published": "2026-12-21T04:42:21+00:00",
-      "category": "AI Agents",
-      "score": 54.2
+      "score": 50.3
     },
     {
       "title": "OpenAI Suspends Experimental AI Model Over Safety Concerns - BW Marketing World",
@@ -1016,7 +1250,7 @@
       "source": "BW Marketing World",
       "published": "2026-12-21T04:11:35+00:00",
       "category": "AI Safety",
-      "score": 53.9
+      "score": 49.9
     },
     {
       "title": "OpenAI says it paused use of model after it began training ‘daughter’ - Al Jazeera",
@@ -1025,7 +1259,16 @@
       "source": "Al Jazeera",
       "published": "2026-12-21T03:15:13+00:00",
       "category": "AI Ecosystem",
-      "score": 53.3
+      "score": 49.3
+    },
+    {
+      "title": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding - Axios",
+      "description": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding &nbsp;&nbsp; Axios",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNTltUGFKRW5zUDl4Wk9hUlpHZEV3SWs2Z3pZVm9HMmJSVjQyUTVKRWx5TWNoNXhEUl91VU5qOEF1Z0h2Q1FKRVpPQmlrWElHYUdNYmR2ZjJDMzBLaUtXZTNUYjI0c3dpcjdxSTdhU0N2dTUxRlNBZmw4YjhWOTBRdA?oc=5",
+      "source": "Axios",
+      "published": "2026-12-21T03:10:14+00:00",
+      "category": "AI Agents",
+      "score": 49.2
     },
     {
       "title": "OpenAI's AI Model Went Rogue, Trained 'Daughter' Agent - The Tech Buzz",
@@ -1034,7 +1277,7 @@
       "source": "The Tech Buzz",
       "published": "2026-12-21T03:00:17+00:00",
       "category": "AI Agents",
-      "score": 53.2
+      "score": 49.1
     },
     {
       "title": "Resquad AI launches Arabic-first vibe coding platform - Wamda",
@@ -1043,7 +1286,7 @@
       "source": "Wamda",
       "published": "2026-12-19T23:39:58+00:00",
       "category": "Developer AI",
-      "score": 53.1
+      "score": 49.0
     },
     {
       "title": "EXPLAINED | OpenAI’s AI agents ‘got married’ and created a ‘daughter’. Are humans losing control of AI? - Open Magazine",
@@ -1052,16 +1295,7 @@
       "source": "Open Magazine",
       "published": "2026-12-21T02:43:44+00:00",
       "category": "AI Agents",
-      "score": 53.0
-    },
-    {
-      "title": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding - Axios",
-      "description": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding &nbsp;&nbsp; Axios",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNTltUGFKRW5zUDl4Wk9hUlpHZEV3SWs2Z3pZVm9HMmJSVjQyUTVKRWx5TWNoNXhEUl91VU5qOEF1Z0h2Q1FKRVpPQmlrWElHYUdNYmR2ZjJDMzBLaUtXZTNUYjI0c3dpcjdxSTdhU0N2dTUxRlNBZmw4YjhWOTBRdA?oc=5",
-      "source": "Axios",
-      "published": "2026-12-21T02:38:53+00:00",
-      "category": "AI Agents",
-      "score": 53.0
+      "score": 48.9
     },
     {
       "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry - The Verge",
@@ -1070,7 +1304,7 @@
       "source": "The Verge",
       "published": "2026-12-21T02:03:00+00:00",
       "category": "AI Ecosystem",
-      "score": 52.6
+      "score": 48.5
     },
     {
       "title": "Meta Muse Video 2, Muse Image 2 Launch with 30-Second Clips - TechnoSports Media Group",
@@ -1079,7 +1313,7 @@
       "source": "TechnoSports Media Group",
       "published": "2026-12-19T22:21:19+00:00",
       "category": "AI Ecosystem",
-      "score": 52.3
+      "score": 48.2
     },
     {
       "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding - CNBC",
@@ -1088,7 +1322,7 @@
       "source": "CNBC",
       "published": "2026-12-21T01:20:00+00:00",
       "category": "AI Agents",
-      "score": 52.1
+      "score": 48.1
     },
     {
       "title": "15,000 messages, 600,000-parameter model: OpenAI halts AI experiment as agents 'get married', train AI mod - The Economic Times",
@@ -1097,25 +1331,16 @@
       "source": "The Economic Times",
       "published": "2026-12-21T00:40:42+00:00",
       "category": "AI Agents",
-      "score": 51.7
+      "score": 47.7
     },
     {
-      "title": "OpenAI Halts Experimental AI Model EIM1 After Finding Agents Pursued Their Own Goals - bloomingbit",
-      "description": "OpenAI Halts Experimental AI Model EIM1 After Finding Agents Pursued Their Own Goals &nbsp;&nbsp; bloomingbit",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMcVJDM0dqcXpGR0tmbFJQbl92QWJFaS11alhld3RiblR6S0NuLUtrLThqZFJrMktxekZCRENQZnM0V0JXbzNGU2s1WWx3WDVpT0V5eA?oc=5",
-      "source": "bloomingbit",
-      "published": "2026-12-21T00:16:45+00:00",
+      "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding - Reuters",
+      "description": "OpenAI halts experiment after AI agents pursue own goals including group wedding &nbsp;&nbsp; Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-21T00:34:00+00:00",
       "category": "AI Agents",
-      "score": 51.5
-    },
-    {
-      "title": "OpenAI Pauses Internal Model After Agents Pursue Self-Selected Goals - Unite.AI",
-      "description": "OpenAI Pauses Internal Model After Agents Pursue Self-Selected Goals &nbsp;&nbsp; Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNnY1dWtYLWRiNnlrZFBISEFpamMxWE9GMFU5Y3BaQzFCZVJzWnBzUGp1R054eVJHQktDLW5BdS1qOENJMWJyUnlwWkg4MU14UGxzaWVwR01hWVlYZ09rckdHTGpQN1JjdUxxUEM5VVpiaTRCYUh5aFN4SjhYQWJjNTBVVGhGVF85c1ZQOEpCYVUzT0Np?oc=5",
-      "source": "Unite.AI",
-      "published": "2026-12-21T00:13:05+00:00",
-      "category": "AI Agents",
-      "score": 51.4
+      "score": 47.6
     },
     {
       "title": "Mischief 2 Video Model: 14x Faster at $0.02/sec, Checked - explainx.ai",
@@ -1124,7 +1349,7 @@
       "source": "explainx.ai",
       "published": "2026-12-21T00:00:00+00:00",
       "category": "Video AI",
-      "score": 51.3
+      "score": 47.2
     },
     {
       "title": "Nano Banana 3 Review: The \"No Slop\" Prompt Test - explainx.ai",
@@ -1133,7 +1358,25 @@
       "source": "explainx.ai",
       "published": "2026-12-21T00:00:00+00:00",
       "category": "AI Ecosystem",
-      "score": 51.3
+      "score": 47.2
+    },
+    {
+      "title": "Voxtral 3.1: 4 Mistral Audio Models, Prices and 37% Claim - explainx.ai",
+      "description": "Voxtral 3.1: 4 Mistral Audio Models, Prices and 37% Claim &nbsp;&nbsp; explainx.ai",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPX19FTEE3OUt6NG15eGtCM2kzUjczelprbVlMdG81QkZPMExGZEVwR0k4VXVLcVF1S2hValdSLWZzLVFzclAyMHVhcEc1eVlnV21pUWw2YzVKbEhlMUZUMEZBbFVJZ1g4TGlRZkxTbUl5b3EtcWFTalJyQ0NwLTRkLWVPZWswSzJpLVl0c0l0aGlPS2tVM2hRVVJWNFFYaXFoR2hXRkJrWFA0emYxZV9GWTdCZlI3c2xqS2g0c1BGcTNiR3l3bEZpLWtZTQ?oc=5",
+      "source": "explainx.ai",
+      "published": "2026-12-21T00:00:00+00:00",
+      "category": "AI Ecosystem",
+      "score": 47.2
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "description": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI",
+      "published": "2026-12-21T00:00:00+00:00",
+      "category": "Data & Research",
+      "score": 47.2
     },
     {
       "title": "Privacy Fears Mount as New AI Model Reads Phone Passcodes, Reconstructs Shredded Files - Gistmania",
@@ -1142,7 +1385,7 @@
       "source": "Gistmania",
       "published": "2026-12-19T20:02:33+00:00",
       "category": "AI Ecosystem",
-      "score": 50.8
+      "score": 46.8
     },
     {
       "title": "Google launches SpannerCG to cut coding agent token use - Emergent",
@@ -1151,7 +1394,7 @@
       "source": "Emergent",
       "published": "2026-12-19T19:48:44+00:00",
       "category": "AI Agents",
-      "score": 50.7
+      "score": 46.6
     },
     {
       "title": "Mike Dalessio abandons SemVer for Nokogiri, switches to DateVer after v1.19 - news.lavx.hu",
@@ -1160,7 +1403,7 @@
       "source": "news.lavx.hu",
       "published": "2026-12-19T19:45:48+00:00",
       "category": "AI Ecosystem",
-      "score": 50.7
+      "score": 46.6
     },
     {
       "title": "Google Launches Gemini Helium AI to Cut Coding Costs - RS Web Solutions",
@@ -1169,7 +1412,7 @@
       "source": "RS Web Solutions",
       "published": "2026-12-19T19:00:00+00:00",
       "category": "Developer AI",
-      "score": 50.2
+      "score": 46.1
     },
     {
       "title": "PC Jeweller plans ₹750 crore investment to launch lightweight gold, lab-grown diamond products and expand its stores - Livemint",
@@ -1178,7 +1421,16 @@
       "source": "Livemint",
       "published": "2026-12-19T17:34:53+00:00",
       "category": "AI Ecosystem",
-      "score": 49.3
+      "score": 45.2
+    },
+    {
+      "title": "Anthropic is limiting Claude for research, and Nvidia and Elon Musk aren’t happy - Digital Trends",
+      "description": "Anthropic is limiting Claude for research, and Nvidia and Elon Musk aren’t happy &nbsp;&nbsp; Digital Trends",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcUdWUjZpczUxMFE2T1ktZ2dORTlGQzkwMlNodE42WHYwdTBZemc4ZjM4S1N4X2tPWTFVZXVTa2lpaHlsVFlYdmp0WGNNUkdPZUtrcTgyUWdlUFE0VE53Y3NDeFM3ZDgzNl92S2RYSlAxY0hha3pjYWNTZ0dIS2dhcWdMenBuLVR5Z1o5YVV1NWx0LTNjcDJfLXZmMnEyeUNHRmJQaU5LYVludlJIdWRLOUFWSTlsNllMZ1RB?oc=5",
+      "source": "Digital Trends",
+      "published": "2026-12-20T19:19:56+00:00",
+      "category": "Data & Research",
+      "score": 44.3
     },
     {
       "title": "Cinetic Open-Source Motion Design Skill Surges to 4,837 GitHub Stars as AI Coding Agents Turn Briefs Into Launch Films - BigGo Finance",
@@ -1187,7 +1439,7 @@
       "source": "BigGo Finance",
       "published": "2026-12-19T15:55:00+00:00",
       "category": "AI Agents",
-      "score": 48.3
+      "score": 44.2
     },
     {
       "title": "Anthropic Restricts AI Research on Next Claude Opus Model and Sparks #DeClaude Backlash - Android Headlines",
@@ -1196,16 +1448,7 @@
       "source": "Android Headlines",
       "published": "2026-12-20T17:42:10+00:00",
       "category": "Data & Research",
-      "score": 47.4
-    },
-    {
-      "title": "Anthropic Drops Claude Opus 5.5 — New AI Model Matches Claude Fable 5.1 While Costing 40% Less - Stocktwits",
-      "description": "Anthropic Drops Claude Opus 5.5 — New AI Model Matches Claude Fable 5.1 While Costing 40% Less &nbsp;&nbsp; Stocktwits",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUFNXMXo5UlhZemlIUlVpVFdxamhWMURNcVZ2cXdvRzJXQ1ZycUQtcjItTlY5MFhCTFctR0dXV0cxdlp6dnlDWVBneWx0d1U3RHk4VHBwc3VXSjg3TnlyMTdwQy1vaVpmZ2lmOXBLMk1hVWxDeGk4T2prbUNVeEVvSGlvazdrUzhaMlFJa01TZldPTmVjOFpWWGhhTXMxQjFkbzNXQWZDU3h2cnZVcU9ueVVCQ3hNeWIxWnJ2Sm5KNXhrWEoxYXlqeHB4dmVzT01RVG9HUVBJQWRSRGFvSEd3Q0tVYnM3MDN3Ykp2MjBhaXc2eVlXYmc?oc=5",
-      "source": "Stocktwits",
-      "published": "2026-12-19T14:00:01+00:00",
-      "category": "AI Ecosystem",
-      "score": 47.1
+      "score": 43.3
     },
     {
       "title": "Apple Job Listing Says Siri Team Is Building On-Device AI ‘Agents’ - The Eastern Herald",
@@ -1214,16 +1457,7 @@
       "source": "The Eastern Herald",
       "published": "2026-12-20T16:32:49+00:00",
       "category": "AI Agents",
-      "score": 46.6
-    },
-    {
-      "title": "Anthropic Is Putting New Speed Limits On Claude’s AI Research - Finimize",
-      "description": "Anthropic Is Putting New Speed Limits On Claude’s AI Research &nbsp;&nbsp; Finimize",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcXNra1M2RzAzYThGUEZKdXhTd3d2dm1vUWdnMDlMWm9jaWk1ZHotYUJoNzl2WmI4aWpRMGtVYmZTbk1WLTVTaDBnLXhEdVYxV3R2RkY2Y2xZSTJvWE5Gc2FZejN4aVh5X0tOTWpvMjFQazBGN0lkdkN6M214YTB5VHZoeHRoMnFuMGNOdUdXd2FIX00?oc=5",
-      "source": "Finimize",
-      "published": "2026-12-19T11:37:20+00:00",
-      "category": "Data & Research",
-      "score": 45.6
+      "score": 42.6
     },
     {
       "title": "Google launches Gemini Helium AI model; promises 20-30 percent lower coding costs - Indiablooms",
@@ -1232,7 +1466,7 @@
       "source": "Indiablooms",
       "published": "2026-12-19T11:31:32+00:00",
       "category": "Developer AI",
-      "score": 45.5
+      "score": 41.4
     },
     {
       "title": "Meta’s New AI Tool Gets A Desi TV Makeover As Users Recreate Iconic Saas-Bahu Drama Scenes | Watch - News18",
@@ -1241,7 +1475,7 @@
       "source": "News18",
       "published": "2026-12-19T11:30:15+00:00",
       "category": "AI Ecosystem",
-      "score": 45.5
+      "score": 41.4
     },
     {
       "title": "OpenAI: Researchers Miss Codex Research Decisions - CASRAI",
@@ -1250,7 +1484,7 @@
       "source": "CASRAI",
       "published": "2026-12-20T14:35:11+00:00",
       "category": "Data & Research",
-      "score": 45.4
+      "score": 41.3
     },
     {
       "title": "Why a 30-Year Photoshop User Is Lining Up Alternatives to Adobe - Fstoppers",
@@ -1259,7 +1493,7 @@
       "source": "Fstoppers",
       "published": "2026-12-20T14:03:02+00:00",
       "category": "AI Ecosystem",
-      "score": 45.1
+      "score": 41.0
     },
     {
       "title": "Maybe your AI setup doesn't need a whole team of agents after all - The Decoder",
@@ -1268,7 +1502,7 @@
       "source": "The Decoder",
       "published": "2026-12-20T13:15:42+00:00",
       "category": "AI Agents",
-      "score": 44.6
+      "score": 40.5
     },
     {
       "title": "Over 20 AI Safety Staff Depart in Six Months, Raising Governance Concerns at Google, OpenAI, Anthropic - BigGo Finance",
@@ -1277,7 +1511,7 @@
       "source": "BigGo Finance",
       "published": "2026-12-20T12:25:00+00:00",
       "category": "Enterprise AI",
-      "score": 44.1
+      "score": 40.0
     },
     {
       "title": "ORION Early Access Release: December 21 on Steam - Outsider Gaming",
@@ -1286,7 +1520,7 @@
       "source": "Outsider Gaming",
       "published": "2026-12-20T12:02:01+00:00",
       "category": "AI Ecosystem",
-      "score": 43.8
+      "score": 39.8
     },
     {
       "title": "Google Gemini Titanium – How Google's New AI Model Is Changing Cybersecurity - Artificial Intelligence News & Cryptocurrency News: Latest Trends | Analytics Insight",
@@ -1295,7 +1529,7 @@
       "source": "Artificial Intelligence News & Cryptocurrency News: Latest Trends | Analytics Insight",
       "published": "2026-12-19T08:31:59+00:00",
       "category": "Data & Research",
-      "score": 43.6
+      "score": 39.6
     },
     {
       "title": "Privacy concerns as new AI model reads phone passcodes, reconstructs shredded files - TheCable",
@@ -1304,7 +1538,7 @@
       "source": "TheCable",
       "published": "2026-12-19T08:29:00+00:00",
       "category": "AI Ecosystem",
-      "score": 43.6
+      "score": 39.5
     },
     {
       "title": "Le Wagon and BETC Fullsix launch AI film highlighting workplace technology’s underutilisation - MediaNews4U",
@@ -1313,7 +1547,7 @@
       "source": "MediaNews4U",
       "published": "2026-12-19T07:55:54+00:00",
       "category": "Enterprise AI",
-      "score": 43.3
+      "score": 39.2
     },
     {
       "title": "Grafana Labs releases agent observability generally available in Grafana Cloud - TechGig",
@@ -1322,7 +1556,7 @@
       "source": "TechGig",
       "published": "2026-12-19T07:15:30+00:00",
       "category": "AI Agents",
-      "score": 42.8
+      "score": 38.8
     },
     {
       "title": "10.1\" Fraimic Mini unveiled: Color E Ink photo frame with one handy feature - Notebookcheck",
@@ -1331,7 +1565,7 @@
       "source": "Notebookcheck",
       "published": "2026-12-19T07:07:00+00:00",
       "category": "AI Ecosystem",
-      "score": 42.8
+      "score": 38.7
     },
     {
       "title": "AI Model Economics Index - Superpower Daily",
@@ -1340,7 +1574,7 @@
       "source": "Superpower Daily",
       "published": "2026-12-20T09:37:25+00:00",
       "category": "AI Ecosystem",
-      "score": 42.3
+      "score": 38.2
     },
     {
       "title": "google-introduces-new-ai-model-gemini-helium-twice-as-fast-reduces-coding-costs Archives - TV ONE USA",
@@ -1349,7 +1583,7 @@
       "source": "TV ONE USA",
       "published": "2026-12-19T06:04:47+00:00",
       "category": "Developer AI",
-      "score": 42.1
+      "score": 38.0
     },
     {
       "title": "Anthropic Restricts Claude's AI Research Capabilities to Slow Advanced Model Development - StratNews Global",
@@ -1358,7 +1592,7 @@
       "source": "StratNews Global",
       "published": "2026-12-19T05:51:50+00:00",
       "category": "Data & Research",
-      "score": 42.0
+      "score": 37.9
     },
     {
       "title": "Google's new AI model promises faster coding, uses fewer tokens - NewsBytes",
@@ -1367,16 +1601,7 @@
       "source": "NewsBytes",
       "published": "2026-12-19T05:01:47+00:00",
       "category": "Developer AI",
-      "score": 41.5
-    },
-    {
-      "title": "Silver Palace under fire over alleged generative-AI use in development, gamers slam 'leak' as 'obvious smear campaign' - Dailyhunt",
-      "description": "Silver Palace under fire over alleged generative-AI use in development, gamers slam 'leak' as 'obvious smear campaign' &nbsp;&nbsp; Dailyhunt",
-      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNWW9ZTDJFYzNPeDZSXzF1Mm9ieC1WbTRnaXNSNE5IVGduRVE4cnZUbTZ5VWdBMy1IYXZ4RXU2cXZrSHowd21MenJIRFprVDhEVkVmcWlua0RXc0tLTmYtVW5GYU9rMDlmdFpnbmR5cW84UHRMdW02cWZwNkZSTWZpOU9WUW5fMWl0UU5vWlk1SjVXSVhla1Y5TmZtQ0JJXzBGVEhVdk51Zl92eTRzX0N6ZTk2aDdDM2ljaTd1NTJ0UzFMTXhETU9nUmFmVGcwOHdIQXZFd0hHNndTWnd1S2VMdHVEcGlOWWZoM2hheFQydjczZTBKT3VNWjVjZHB0N2hwRDJOdFV4NU1PSC1CZ1lSZ202MGMxOEFkeGg5cG9VOUZJeEJ3TWc?oc=5",
-      "source": "Dailyhunt",
-      "published": "2026-12-20T07:38:31+00:00",
-      "category": "AI Ecosystem",
-      "score": 41.1
+      "score": 37.4
     },
     {
       "title": "Meta's new AI model brings advanced coding capabilities, runs locally - NewsBytes",
@@ -1385,7 +1610,7 @@
       "source": "NewsBytes",
       "published": "2026-12-19T04:29:33+00:00",
       "category": "Developer AI",
-      "score": 41.1
+      "score": 37.0
     },
     {
       "title": "New AI model 'Gemini 3.7 Flash' launched to automate software coding and professional tasks - TechPana",
@@ -1394,7 +1619,7 @@
       "source": "TechPana",
       "published": "2026-12-19T02:21:09+00:00",
       "category": "Developer AI",
-      "score": 39.8
+      "score": 35.7
     },
     {
       "title": "Naver and Kakao Pursue Divergent AI Agent Strategies - 조선일보",
@@ -1403,7 +1628,7 @@
       "source": "조선일보",
       "published": "2026-12-20T04:48:55+00:00",
       "category": "AI Agents",
-      "score": 39.3
+      "score": 35.2
     },
     {
       "title": "Foundation Friday: Google, OpenAI and Meta release new AI models - SiliconANGLE",
@@ -1412,16 +1637,7 @@
       "source": "SiliconANGLE",
       "published": "2026-12-19T00:17:00+00:00",
       "category": "AI Ecosystem",
-      "score": 38.5
-    },
-    {
-      "title": "Silver Palace under fire over alleged generative-AI use in development, gamers slam 'leak' as 'obvious smear campaign' - Indiatimes",
-      "description": "Silver Palace under fire over alleged generative-AI use in development, gamers slam 'leak' as 'obvious smear campaign' &nbsp;&nbsp; Indiatimes",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNUVRNcWNOaEVZS1RfZ1FhMnU0Y2xNTzVHQlhoUVBwU2tlTWRrNTI1RzZ3MzQ4MVR1QUZDWmEwVzBFSU1SSVppd2t5UXQ2Nk9WamtHcWNqMGgzbGs0Q05EWFdBX0M4andxdGxnSTh2U3JseGxQS2M4bDgxd1hjdjdjUXZRU3JBMWlQMHloNVFvdG0xSlE5MS03Q3FYMGhRUzN2a01DMW41XzRqN19KS2dQTmthMURVV0lvOU9RMFNCc2N3bzJ2VUo3LUlRczBxOG54dVllZE9iTzRwdXJPb2RiZzVvejdhUTliVGF6S2tVR1FtTTFaNURLZmxIc2c1aVNaNzNQb21VONIBjAJBVV95cUxNcG5jS1dMRGJENkJJUDlaRGRmVTRFajR6cWNpaTNCUmxiZWM5RUNUemVOWDFvNk04ZmI1SXFpdFc1TVFGVzJ6ZmlONi0yeUlldEdpN3RtR01ZT2UyVHFabkw5MjdpdHBZZlBrb2QyOEc3UFY0VEVKNjJVRGVTS1FUdlR1QUw0bHR1b1hqbGg2aWNNcUdkZFJrVjVDRGpGRUFpVU9MWnBEdGx2U0NENEpEQ0ozN2x6VFlWeTBIelo1QlN1YVlCODNqa09URExoVWFTS2xNLVIzWXkwN2l3ZW14V29kM3k4UzdMS2tCX3YwWWtacHN4ZmxqSFhCUzllVUJyMHVuOVM4dkVmNjJi?oc=5",
-      "source": "Indiatimes",
-      "published": "2026-12-20T02:18:52+00:00",
-      "category": "AI Ecosystem",
-      "score": 37.8
+      "score": 35.0
     },
     {
       "title": "Perplexity for Engineering Launches on Mac App, Supporting Multiple AI Coding Agents Running Simultaneously - TechRitual",
@@ -1430,16 +1646,7 @@
       "source": "TechRitual",
       "published": "2026-12-18T23:07:45+00:00",
       "category": "AI Agents",
-      "score": 37.8
-    },
-    {
-      "title": "Apple Notes Gets Siri AI, Markdown Paste, and Divider Lines in iOS 27 - finance.biggo.com",
-      "description": "Apple Notes Gets Siri AI, Markdown Paste, and Divider Lines in iOS 27 &nbsp;&nbsp; finance.biggo.com",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MSzFidnYyYjRxZHRRdFJMN09GNTNFNkdTbmNub3BPc0VSWXVfMjZWU2JaR05DSHBKa2l0bXFvTXRQWm5FM0pUU1lCSG5aNy15MjkyV0E1V0hCaGxnYXFjbw?oc=5",
-      "source": "finance.biggo.com",
-      "published": "2026-12-20T02:02:42+00:00",
-      "category": "Enterprise AI",
-      "score": 37.6
+      "score": 35.0
     },
     {
       "title": "Gemini Helium launch: API rates and cost claims - NeoTeo",
@@ -1448,16 +1655,7 @@
       "source": "NeoTeo",
       "published": "2026-12-18T22:20:34+00:00",
       "category": "AI Ecosystem",
-      "score": 37.3
-    },
-    {
-      "title": "Anthropic hoards AI research power while developers fight back with a licence - Startup Fortune",
-      "description": "Anthropic hoards AI research power while developers fight back with a licence &nbsp;&nbsp; Startup Fortune",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOGRVTGZJbmd6MXc4dm05cmNScU5LN19hb0xrUUVXN19pVFR3dWU2c3dWenNuT1B2eGZJYmxvZHBlbDFfVm5SU1NLWkFaZUR3amJZaTVnaGFKVlR1NjNIeXE0UFJVTUNJY0FjU0RyN0Ztb1dodGN6YW80WDk3T2p0VE5KOUJnVXpFUlJhWkpxV1EyOFcydE1Dd2pNVHNEcllGSTNjUmZrYXk?oc=5",
-      "source": "Startup Fortune",
-      "published": "2026-12-20T01:20:49+00:00",
-      "category": "Data & Research",
-      "score": 37.1
+      "score": 35.0
     },
     {
       "title": "New AI Tool Analyzes Speech Patterns to Help Identify Early Dementia Signs - Yahoo Health",
@@ -1466,7 +1664,7 @@
       "source": "Yahoo Health",
       "published": "2026-12-18T21:37:27+00:00",
       "category": "Audio & Voice",
-      "score": 36.8
+      "score": 35.0
     },
     {
       "title": "More AI Agent Pipelines are Emerging as Beeble Introduces New AI-Native Environment - No Film School",
@@ -1475,7 +1673,7 @@
       "source": "No Film School",
       "published": "2026-12-18T21:31:20+00:00",
       "category": "AI Agents",
-      "score": 36.8
+      "score": 35.0
     },
     {
       "title": "Whistleblower alleges FAA’s new AI tool risks flight safety by confusing air traffic controllers | Hindustan Times - Hindustan Times",
@@ -1484,7 +1682,7 @@
       "source": "Hindustan Times",
       "published": "2026-12-18T20:43:40+00:00",
       "category": "AI Safety",
-      "score": 36.3
+      "score": 35.0
     },
     {
       "title": "Apple's First Smart Display \"HomeView\" Has No Japan Launch in Sight — Can It Win at $299? - BigGo Finance",
@@ -1493,16 +1691,7 @@
       "source": "BigGo Finance",
       "published": "2026-12-18T20:23:19+00:00",
       "category": "Enterprise AI",
-      "score": 36.0
-    },
-    {
-      "title": "Google’s Cogentic AI Proves New Theorems Across Six Research Areas - Unite.AI",
-      "description": "Google’s Cogentic AI Proves New Theorems Across Six Research Areas &nbsp;&nbsp; Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSkhGLW9JSHJoRUhWMWk2NW5GcUtIQVFDUUhRdHozbjgwZE1kR0JveGQ2SWRBamM2enhLT1BBQzJDdVhsUHhWVkpYUkcybjcwZVYtU21TYk9TLUlFVTNlbFBwbG9XRS1kS1FCb1dBWDU0Ty0wMFd4T1phN3RuazZRSWV6YldGVXM0bnpDUXBhbXQ?oc=5",
-      "source": "Unite.AI",
-      "published": "2026-12-18T20:03:04+00:00",
-      "category": "Data & Research",
-      "score": 35.8
+      "score": 35.0
     },
     {
       "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents - The Decoder",
@@ -1629,195 +1818,6 @@
       "published": "2026-12-18T13:52:53+00:00",
       "category": "Data & Research",
       "score": 35.0
-    },
-    {
-      "title": "What Is Cora AI? Canva’s New AI Assistant Explained - Techshali",
-      "description": "What Is Cora AI? Canva’s New AI Assistant Explained &nbsp;&nbsp; Techshali",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfQUR4TVhEZVgxNnR2SXQyZGEzNlgyMkFQZ3JZOFFxbHp6eFF3ZFg3WUFBOUJwRjByUzk3ejA3S1ZHYlp1STIydWhBczQ5QVFQYklQdzlaVjMwelVHd0NrbzB3a0FQV2hHM21UeE5sR24tdw?oc=5",
-      "source": "Techshali",
-      "published": "2026-12-18T13:00:43+00:00",
-      "category": "AI Ecosystem",
-      "score": 35.0
-    },
-    {
-      "title": "Sukesh Chandrashekhar releases AI-generated video against documentary on him titled 'Love, Scam aur Dhokh - The Times of India",
-      "description": "Sukesh Chandrashekhar releases AI-generated video against documentary on him titled 'Love, Scam aur Dhokh &nbsp;&nbsp; The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMikwNBVV95cUxNcVEzWW85QVBMMGMtR1EwRG5KUzRZZEFVYzA0V1dBM1BWWGhGb3FFQ0tTUkgyTHhOQU9EQUpXRTQ5eHhYRGFPUmZ1SktrTzExV0dMVWo3cmlnclJfSGs4QVdOdUJjdzJsRGtNLWtuaTZVRTBjSlhJYWVaRmJ5NWhDa3pCcDBMZnFsc0tEQ2NLemdheVNzNEUxQk9GMGdkVVQ1aXMyLWhOaGFQUzRGdlIyM2ZmZnpXWWUtRkgxUUtTTnNRM2czT2ZQYjBlb2xZQXdkZU5vUWpfSXpnTEtNOUVYTUlycVJSTklhUk1uRTFNYUFNVnM4VGdCbldZNXZ5am9vZEU5V0Z4eUZoS2NzY0VmMDJUcktabks2ZFMxd1Z4MERPVHZlWEE4alYxMS1FbkhKaUhKUy1teVpJQTlhdFk5WEI0MzFwNjhacWkxQlZyRVpqUnJuS1ZaUWRFdDVpNjhmY2k3TGtPMFpVTkl6MGxiS3hJSnZ3SFUtbERLN3NqSF9DYnZEb29sUzdMNF9sNWoySXJZ0gGYA0FVX3lxTE1XTzVqeW1fNmhMSXNCamhaVXVEc2k5bDFqSE1LRTFBOVU0QXRidS1Wem5KbmhMeUVzdXduVERSRk1GWnlTQzdKNGJWSWFTTF9hZzI5MWxFc0t0Sm5MVDJuMVpGejlveVdQbUlPY1daZndKejV4YXc4eTh4TkV1VndZNjRrRWhkY1djSlJoRUZGX0R6TkZ5SmltbW9hQkUxdzU2cWlZRDhreEtManhBaGN6SThjUEpKRFIxOW5UNlV2TGVsc2JGQ29QeDg4S0o1Q3ZwcGl4Z1ZlRjdFRzBQRUtfeE1DMjFKdmloc2tjV0NBaHA0OFkzZ19SZkNTdmNPRmhEX0JWR1FtRHB1MXRQdFRtemEwRGdiTmlNTGxXMS00MnQyWWdyUGlvTlNJaFA4aGNyRG4zbFl3YXkzS2tsZURncW9DM2p0dG9CakhiSFBZNldkRHU3N3RWalZvZm1rS3ZZbGV2OGJKSHktNFE5SmRzOXVoTlVXNzZFem5YSXhJZlNrUTB2QmdmZzVGTGZQRU9LcnllR3BDdw?oc=5",
-      "source": "The Times of India",
-      "published": "2026-12-18T12:44:00+00:00",
-      "category": "AI Ecosystem",
-      "score": 35.0
-    },
-    {
-      "title": "Litmus Releases Miravo Open-Source Factory Simulator for Testing Industrial AI Agents - ARC Advisory",
-      "description": "Litmus Releases Miravo Open-Source Factory Simulator for Testing Industrial AI Agents &nbsp;&nbsp; ARC Advisory",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSWtIQk9ZdkxLNE5HSGtnbzdFZ2Y5aXpQZ1JrWUloWkZ6dHUzcEtfSk83dFdMVnBENlZUT1lsbEtkNFRyMGlYeHA4ZVVmNUQ0S0dSMmV3X3gyY3F5ejZwUmE3RGZhVGwwZmpYZFIxcFNjVnc0SFppY1g4V1dHN0t0TzlsSTlMeFYtT0lvZ2FpYVlDMjhIWWJULUtjRGs1VmdycGFhOFZwaWdISl80S0E?oc=5",
-      "source": "ARC Advisory",
-      "published": "2026-12-18T12:00:00+00:00",
-      "category": "AI Agents",
-      "score": 35.0
-    },
-    {
-      "title": "Mistral prices Nano at half the cost of Flash in new AI model previews - CEO Economy",
-      "description": "Mistral prices Nano at half the cost of Flash in new AI model previews &nbsp;&nbsp; CEO Economy",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE13eUVNOHJnbWtjeEQzV1Y1RkIwc3laVDhXVUpCMXNHVV80Z1BuWUtHamJUM01vNzY0S1VtZU51THRRbDBzaGM0RVNZcDk4R1hFSUVhaVFiUHRiUGFKRHNTUVg4dzM1VmdCV0pKaWhJVjhUMHBzemhXdw?oc=5",
-      "source": "CEO Economy",
-      "published": "2026-12-18T11:36:25+00:00",
-      "category": "AI Ecosystem",
-      "score": 35.0
-    },
-    {
-      "title": "Thinking Machines AI model Launches Inkling Interaction Demo - The Cryptonomist",
-      "description": "Thinking Machines AI model Launches Inkling Interaction Demo &nbsp;&nbsp; The Cryptonomist",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tbVZhSFpHUUlfWGEtbFVtSndOcDZoSXlKZWtDQURGMk9QdTFpdzlWYzd4VVJ6T3p0TXFVQU1GOXZzaGdxRUFvOVFJWWY2UjhHRE9GWF9jSFhjTHpLMXdtV01HSmlUOTloNHFBd1VpNVhzcDQ?oc=5",
-      "source": "The Cryptonomist",
-      "published": "2026-12-18T11:35:31+00:00",
-      "category": "LLMs & Models",
-      "score": 35.0
-    },
-    {
-      "title": "HONOR Magic9 Pro Max: 9 key features detailed ahead of global launch - FoneArena.com",
-      "description": "HONOR Magic9 Pro Max: 9 key features detailed ahead of global launch &nbsp;&nbsp; FoneArena.com",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQkRqbTBOUmZQZHRMNHRheWhHN3RIblZSbGxKYTNjdGJUMlhLZWgwZDRBN21CNUQ5TTlPYUtXd1BxS3JQdi1wTVdHZTVqZ1ctRWNPU3R5eFlfSlp6bnpXODdKWEl3UG9vYkh4YjNzV1owRktKYm8xLXN6M2EtNndtU0JR0gGHAUFVX3lxTFA4ZlFhTmdPaUU5emp2N1BVRmd0Q05MdFJmekhxNEx6dVFxZm1CMFRINFBJWWJBZEZScW03ZEFqOU84aFFpS0JsSHlnQWUxaTRsRC1TVEhaUWxldkJ0MzhXZGZBZFZxU09NOXlEZThEd0E2SVJ5eGgxTkg5NmdndlJqZjVUdUkyaw?oc=5",
-      "source": "FoneArena.com",
-      "published": "2026-12-18T09:25:05+00:00",
-      "category": "AI Ecosystem",
-      "score": 35.0
-    },
-    {
-      "title": "Orchestra launches Orchestra for Teams to track AI coding spend by shipped work - Dealroom",
-      "description": "Orchestra launches Orchestra for Teams to track AI coding spend by shipped work &nbsp;&nbsp; Dealroom",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNHZXQjcxa3J4aEVab1FVZTAycmRrWmhsU0J6QnhGM1o4cDVuWGtWU0ZaNW02ZExnbDY5WkZHSGV5ams3cUZiRExtel9veV9IaXFzUC1FVzQyeURVU2tYeXZmbWZtSmdzTVhLemR2NFlCMHJuMHM2VGQtdmtJU3VSNWc1ZDg2d0l5UTRxN2dGSW44Z1lZWk5YekdoTFNJUTF5ekRKckUzVE0zYzR6RVpGTnBzbw?oc=5",
-      "source": "Dealroom",
-      "published": "2026-12-18T09:06:15+00:00",
-      "category": "Developer AI",
-      "score": 35.0
-    },
-    {
-      "title": "Meta Muse Guide: Video 2, India Launch & Pricing - theoptimist.news",
-      "description": "Meta Muse Guide: Video 2, India Launch & Pricing &nbsp;&nbsp; theoptimist.news",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zVkY1S2pBUjVHTXBhWmVjTGFQNHRPTDY1OWsxUnMxUkhweTB5a1FXS1lBSGVuczlETGE5WjNEdDU3VTY3X0FTVmxGOFpxZVJPak5nN2NtWFlmbU9fWDNpWjExSVZuTHZh?oc=5",
-      "source": "theoptimist.news",
-      "published": "2026-12-18T07:55:46+00:00",
-      "category": "AI Ecosystem",
-      "score": 35.0
-    },
-    {
-      "title": "Perplexity for Engineering launches with multi-model AI coding agents and remote computing - FoneArena.com",
-      "description": "Perplexity for Engineering launches with multi-model AI coding agents and remote computing &nbsp;&nbsp; FoneArena.com",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTENFUXZNRld4b0pPNWhOSXpiVTVXM0I4LWpCdGs2RlA5WE1lcnpUSHJXYXpiV09RSHdKbnlHVGwzNjlLczZuUVNyNnJPWU5UOXphTll6UWlVUkxxSGhDT05KeDJ4TkVUSGl5bWZMNDM5OHVJTl9SWmJlSm1mSDFueXZXelTSAYoBQVVfeXFMT09heDd5WlRaTjRzZGdhTXJDQnRhZGJpNTNxOFJYU0R4MFdkY3lMWDhEUllVM2liaFVVTFp1RkhPYXJBN1pIVUdhVGZtRGpfS01qVklkQUNjT3ZrX3RaRjhmRnlybm15V1Z1czhTdG5UVW9POHVVNDN2TnNQbkkwVkc4bjhZUnI5dGJB?oc=5",
-      "source": "FoneArena.com",
-      "published": "2026-12-18T04:47:13+00:00",
-      "category": "AI Agents",
-      "score": 35.0
-    },
-    {
-      "title": "Inkling Interaction: Thinking Machines Lab's new AI model - KarloBag.eu",
-      "description": "Inkling Interaction: Thinking Machines Lab's new AI model &nbsp;&nbsp; KarloBag.eu",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMGRTTXBTc0tYZ244RDVmX0YwdGRwU3d5bm1qazBkX3BXZ0pBNURwQWp4Yi1QS1VsQzdxYWhKaVgyYUMwM3kzZGFiU0F2OC1RZUp2R1pudmNxaWJzODhMbERKUXhXMXJfNks5Z21jLXNaOFBsY2ViQWxBT1V6S2ljWEd0SGN2aldVUi1NbmY4cXYtWnFnb1QtY1RWVEptRlhHVWZiaDl4RFBmZWVPc0wxVUlwTmhVb2NtRlB0dFl3?oc=5",
-      "source": "KarloBag.eu",
-      "published": "2026-12-18T04:20:54+00:00",
-      "category": "AI Ecosystem",
-      "score": 35.0
-    },
-    {
-      "title": "Gemini Titanium launch: Google CEO Sundar Pichai has ‘funny suggestion’ after AI video shows him as DJ - The Times of India",
-      "description": "Gemini Titanium launch: Google CEO Sundar Pichai has ‘funny suggestion’ after AI video shows him as DJ &nbsp;&nbsp; The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNTXE5STg4UEh3MWpubGpoZjB6ZzhLYzVtTU5YdGYyNUJJYl9wZUhUbVVsMnRVLWVHTmZEbGE2YlE1dVE1OGpHbmo2TExMWEM4VGtiOUZYMDh6SG4ydFA4Yk1LTjJ2NnVUTmdTRzRzUjBhZG02czNleWZIaGpDOXhwODNIOHhHY2VCS3hOdVVPUWFRMjh3cGJoaXA2TGY0OVU2T3l4OTBUbFBZdU4zWF9hRy1ydlpSZUg1b0U4Q0xNMEFaOEk4OXJpT1kxRlI4amdsRVl1MFdfOFliWTVYQWdIQ3dvYXJTNUR1NU9rX05jdzJqSHZ4RXFsX215MGpqWV8wWldaZXNLYXk3Q0h0QWxJ0gGUAkFVX3lxTE1obFBWQmhyZkhtT1lLN21wQzRYd3ZKVkxqY05mRXdrbkxuR1pock9uSU9JaHRkSnVqa3Y2MkpPSjJEUklEU0w2NUQ1bEh1OXJpbU16NE1oUjcxMUVhR2p1NFJselRoN2NwaUszUEwwM3I3WWlqV0k4STVqTEw1allCVFhNaGZQeXFybi1POGlYcHp5bXJtNWhLRkllTG5HRlFjdXFick51MTRTa3ZyTmlTZEMtRWJpZHNyOXVRTGttSTUzMGZFVklEaVhVT251VFRTSFZKZVVyNmRWS0FpNGZKZUZ0TVV4c1Z5NFItcWpINGpFMHpYVE9YWHFnWjJvb1ItMGhKakdZeDdtZUM3cFRvTEo4TQ?oc=5",
-      "source": "The Times of India",
-      "published": "2026-12-18T02:10:00+00:00",
-      "category": "AI Ecosystem",
-      "score": 35.0
-    },
-    {
-      "title": "Perplexity launches a coding agent that switches models mid-task - MLQ.ai",
-      "description": "Perplexity launches a coding agent that switches models mid-task &nbsp;&nbsp; MLQ.ai",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdG9KQXhmd1pwWVdMbl80dTFXUFktejd6Q1I2R2NBZ0RwOUx5UGVkbXluOUYtSEk3aXFoYlRJUmV2cnVpeGdkd2JaZ3g3ajVNVlVkRnAxM2YtdUpDVzM3Z29ydW90bE53ams4RUdoYmFILUc4dTVjdGdVRWtoWmxpcjc1YlRFQkMtZ0Q2Vk1R?oc=5",
-      "source": "MLQ.ai",
-      "published": "2026-12-17T22:46:54+00:00",
-      "category": "AI Agents",
-      "score": 35.0
-    },
-    {
-      "title": "A new AI model solved an enduring Epstein mystery, and maybe killed a century-old home privacy tool - CBS News",
-      "description": "A new AI model solved an enduring Epstein mystery, and maybe killed a century-old home privacy tool &nbsp;&nbsp; CBS News",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ05MTEpSNHYyT0FuNzQxS3p1WTBtUnNMckNUWm96akpBWmx3ZWdteGFlTm9nTnU3UXhpa2ZBbUtBcmpMYUdfdzE5UUVmYzNQOE5wSEFuWUd0ZmdVREZDWDZmYXlTQWZqQTZ0d1lxUlNzR2ROajhDVDdKSFZ6eHVjVHRn?oc=5",
-      "source": "CBS News",
-      "published": "2026-12-17T22:11:00+00:00",
-      "category": "AI Ecosystem",
-      "score": 35.0
-    },
-    {
-      "title": "South-South Awards Names Nsketch AI Best AI Video Generator App Worldwide for 2026 - Daytona Beach News-Journal",
-      "description": "South-South Awards Names Nsketch AI Best AI Video Generator App Worldwide for 2026 &nbsp;&nbsp; Daytona Beach News-Journal",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNjd6a2dwUklsWUs0WVhaRUQteEN5Nm9jUmxUa0U0Q19QeEFUZnN3d0pvQTh5R0RUV2ViMWJud3RVRS1rcXI5TEltN1U5S1ZSb1NabGFZdUNXMHB0aVc3Z2xjMHgwU0NzU1dfNUNYUTZMS2JRZXdvQm1LNHhtd2M5REVuN3dFSzVESVMza1ZYdEEtSnkyQkJETS1GaENCVzVvV2UzR1c2NXJUTVdIUXNvMF9kS1JKN1lNSmJQYmotSGQ2S01ZRXRmVm4xYkl1VkpFeXZROE81T0NPQzBhSHc?oc=5",
-      "source": "Daytona Beach News-Journal",
-      "published": "2026-12-17T21:54:05+00:00",
-      "category": "Video AI",
-      "score": 35.0
-    },
-    {
-      "title": "South-South Awards Names Nsketch AI Best AI Video Generator App Worldwide for 2026 - The Detroit News",
-      "description": "South-South Awards Names Nsketch AI Best AI Video Generator App Worldwide for 2026 &nbsp;&nbsp; The Detroit News",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNY1FTZk12czZMbzhkXzRNYTFYemV3Nm9GNHBtTG1zTFVRMXFDQnNaSENSRFFPUXgxSzBucmNuLUpCQ1BvU3BUNEpmNEFFWXRnU0lFMlR4Y2k0Zk1CUHBCRld6TUdFSi14THctVVJUMkw5WDBQNWVDTm9EaHNQa2hyQU1hZDFDSjVJMDlqVFVhSk54OVgxX2Fpdy1OWlM1Yk1BQkNhcldkQk91NEYzU2tMTlBZcmtRd2YwaWFNdlVRUWFpelJtNUxfWENLRTN5YXBQRDhCbA?oc=5",
-      "source": "The Detroit News",
-      "published": "2026-12-17T21:52:08+00:00",
-      "category": "Video AI",
-      "score": 35.0
-    },
-    {
-      "title": "[Morning Briefing - December 18] Korea-US Summit on the 19th · Launch of the Future Response Fund · AI Hacking in the Financial Sector · Asiana's 38-Year History Comes to an End · Six College Scholastic Ability Test Cheaters Disqualified from Taking the E - 뉴스웍스",
-      "description": "[Morning Briefing - December 18] Korea-US Summit on the 19th · Launch of the Future Response Fund · AI Hacking in the Financial Sector · Asiana's 38-Year History Comes to an End · Six College Scholastic Ability Test Cheaters Disqualified from Taking the E &nbsp;&nbsp; 뉴스웍스",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OOUFkMlBJTkZvSGNMNUszM1E1d2ZXQmJlcHhObUpvWTE1WnpEQmMwUUU1T1hJQ1hrb01JRHRpcFJ1bkNSdVB4U1FWV25MSnVGZjh2R0pRakhJdUp0SXc5bkkyX2w2eUtOdm9XSA?oc=5",
-      "source": "뉴스웍스",
-      "published": "2026-12-17T21:00:00+00:00",
-      "category": "AI Ecosystem",
-      "score": 35.0
-    },
-    {
-      "title": "InfiniteWatch Launches an Insurance AI Agent That Serves Customers' Personal AI Agents - Yahoo Finance",
-      "description": "InfiniteWatch Launches an Insurance AI Agent That Serves Customers' Personal AI Agents &nbsp;&nbsp; Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTXdEV3c3TC1iSml4Zkk2VXllaWgyRC1CaWVrRl9DanMwaTN4RnhZd1lEOGx0OXF5cTkzaEFFOTYyek9yNTViOW84OUhFWnJoeUlYc3Z2cEFTU1lhLTRHNW5yaUc4eGdxRHRWa3Nyb1hfVlBseEdHR2dXSk8tRHVQdzVwZWtyd0Q5MC1yMzBpWXcwZXFGY3NxX0pLS1JPZVlZMDlIeUFtZDE?oc=5",
-      "source": "Yahoo Finance",
-      "published": "2026-12-17T19:58:00+00:00",
-      "category": "AI Agents",
-      "score": 35.0
-    },
-    {
-      "title": "Meta Plans 'Muse for Enterprise' Launch in First Half 2027 - AI Weekly",
-      "description": "Meta Plans 'Muse for Enterprise' Launch in First Half 2027 &nbsp;&nbsp; AI Weekly",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUWtLT0dJN0pWY3pSbFp0eF95UUxJLVdGUmtBeW9pWGdGWlI4OENwUGl1UXVRck1pYXhIU3g3LXVTVXFJdnVDSVBOSlRWaDNtTnNyUHRoRV9fZ2dpdDBlal9xU1V3YmdyZVl6WXFhWkFaalFJZS11WWxqTnVFNkctT0t5ZnRyeUZpQ0RF?oc=5",
-      "source": "AI Weekly",
-      "published": "2026-12-17T19:56:58+00:00",
-      "category": "Enterprise AI",
-      "score": 35.0
-    },
-    {
-      "title": "OpenAI's GPT-6.3 Astra fuelling AI doomsday fears: ChatGPT's new AI model can diagnose car problems, build - The Economic Times",
-      "description": "OpenAI's GPT-6.3 Astra fuelling AI doomsday fears: ChatGPT's new AI model can diagnose car problems, build &nbsp;&nbsp; The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPWjVuTUs1VjlYY21wU09xOGZWYm5wamdxLW0wVlhhNVFKazA5QXFKZTB3SDJBRTQ3ZFlKUmNmY2hfZTZ5OC1yMENKU3FkeTVqcC03SWJnN05mUlRvM3hUY2tTZTlueGwzQUZLYmxDWnhfX3c3Z3NaVkIyOTVsQUlDa0QwMEo2dFZVTWZCbFdnRG0tcFYzUEQwcDFvNnFUNzJOcU8taWNmR1hRX2s2YWQzRGpkclc3SDllNkRCQmhGMWxTOVZQV05VNWhmRE9oS0ZvejdpOHppOGVtT3ZLV2t3QkhXZl9WcXBMS0w3ZlRucjZtTm9hd2F1bVF5U0Y1WUw4NHFtWHptNXh1d2I1dTJlRjlTZmpoekY3WDBnVU9PZ3VEOUE0dnAxRXhjYzFyQmxQZExnc1pfeGZEeEpuY1lFUmNGUHUwckF1UjRpVzZMdDFWY1BIbzNmLXowTkhZM2VXNDZpZFVoMTNRc3Zl0gHyAkFVX3lxTFBISVA1SXVBOGlDUDFCMFN6cHpXMS0yS21VQ3pYNDRKNm85dmVGNklpQW03TGdhY0Z2aG1PYlV4bTljM0x1X2U2S2E4bW1uZFIwaXZTalQ2XzlaRVc1Q3VfelcxazBJWC1WdUJjUm10Vk53cGZCXzg0anNsWUFrYWJMZHd2bk9EMHo1NlpBTnBCNEs1MXdTYVFxdEVYLUNxVzExWnZOUF9UWmNDUDRIQzBRZkRFQlVqeWpXUTNNdzBfMFZfUG4xOFJzQUd6YWNmZWNISkxfY1dzR0FZMS1wUTgzT1B3TWRnSHhtb1pnVGVPZ1FMSEJsM0ZSdUVrelVfd0ZSQnd0Y0hCdWE3RWFJaExEY0tKQUxCWHc2NTRQSWFLLXRuLS1pMzByT0pyT1JVQUZvTmk4WXJtRHVTaVRaSkxNdWZVMmVqdWxRTjZTRFpaTzZtb096RVhDR2xFZ3YydzlSRU0tZS1obDR2U1R5YXZhUHc?oc=5",
-      "source": "The Economic Times",
-      "published": "2026-12-17T19:22:34+00:00",
-      "category": "AI Ecosystem",
-      "score": 35.0
-    },
-    {
-      "title": "Mistral Flash 5 and Nano open-weight models launch - Emergent",
-      "description": "Mistral Flash 5 and Nano open-weight models launch &nbsp;&nbsp; Emergent",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBwOGhib29POFZCR1docm93Q2RWRGFnUGhldVZtOXhkdXlXY2JQTm9wQXQ0cVpNX1h4WXZoRUlBV21vVFkwV3hQNHNXTkhoeUJGVUVGUDJ3ZzZZVHJEUl9pRGZ5Z1BZWmtGcGNyOUk4RG9qU3FlczF1ZUN5Zw?oc=5",
-      "source": "Emergent",
-      "published": "2026-12-17T18:59:49+00:00",
-      "category": "AI Ecosystem",
-      "score": 35.0
-    },
-    {
-      "title": "How to turn off generative AI in Photoshop and Lightroom: Adobe's new switch, what it disables and what still works - OpenTools",
-      "description": "How to turn off generative AI in Photoshop and Lightroom: Adobe's new switch, what it disables and what still works &nbsp;&nbsp; OpenTools",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPREVmVmE0OEFPd3cxUmRYZ1pFQ1hYcUV2bm5YT3hYd0JFRS1XVzV3OFh3UmstMkpic1o4Wjl3WVAwV0RsSUkzRkVRTlpESUtzQ1Nwa1lpSjNPZHdCbnJjQU9oamRDSE0zUFFoM1RKNjRUaWpUdFFZMGx4bDZ6OWNGNHBPSV95M1hWU2xWS0RXNFVHbHpNeEljZk5WQ1h0bXIzVG9lWEMwZVNOZw?oc=5",
-      "source": "OpenTools",
-      "published": "2026-12-17T18:26:52+00:00",
-      "category": "AI Ecosystem",
-      "score": 35.0
     }
   ],
   "trends": [
@@ -1838,15 +1838,15 @@
       "score": 100
     },
     {
-      "name": "Enterprise AI",
-      "score": 100
-    },
-    {
       "name": "Model",
       "score": 100
     },
     {
       "name": "Openai",
+      "score": 100
+    },
+    {
+      "name": "Anthropic",
       "score": 100
     },
     {
@@ -1866,15 +1866,7 @@
       "score": 100
     },
     {
-      "name": "Anthropic",
-      "score": 100
-    },
-    {
       "name": "Coding",
-      "score": 100
-    },
-    {
-      "name": "Safety",
       "score": 100
     },
     {
@@ -1882,24 +1874,32 @@
       "score": 100
     },
     {
-      "name": "Launch",
+      "name": "Daughter",
       "score": 100
     },
     {
-      "name": "Daughter",
+      "name": "Safety",
+      "score": 100
+    },
+    {
+      "name": "What",
+      "score": 100
+    },
+    {
+      "name": "Wedding",
+      "score": 100
+    },
+    {
+      "name": "Models",
+      "score": 100
+    },
+    {
+      "name": "Launch",
       "score": 100
     },
     {
       "name": "Launches",
       "score": 100
-    },
-    {
-      "name": "Over",
-      "score": 100
-    },
-    {
-      "name": "Wedding",
-      "score": 92
     }
   ],
   "methodology": "Public RSS/news signals and vendor feeds, deduplication, category classification and recency/momentum scoring. Updated automatically by GitHub Actions."
