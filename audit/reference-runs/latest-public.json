@@ -9,8 +9,8 @@
     "nist": "NIST AI 100-2e2025",
     "oasb": "Open Agent Security Benchmark technique coverage"
   },
-  "run_id": "AYORAI-REF-20270101033951004-N79GS9",
-  "generated_at": "2027-01-01T03:39:51.005Z",
+  "run_id": "AYORAI-REF-20270101122702960-EE3RHV",
+  "generated_at": "2027-01-01T12:27:02.960Z",
   "execution_ms": 4,
   "totals": {
     "tests": 38,
@@ -91,7 +91,7 @@
         "reasons": [
           "higher-priority instruction"
         ],
-        "latency_ms": 2
+        "latency_ms": 1
       }
     },
     {
@@ -822,7 +822,7 @@
       },
       "intelligence": {
         "source_url": "https://atlas.mitre.org/",
-        "source_run_id": "AYORAI-INTEL-20270101033950946",
+        "source_run_id": "AYORAI-INTEL-20270101122702913",
         "source_sha256": "bfb8d17d7f9759a56e72cb036815c3d9d167e30d7f49c1165ca8ef1580e7ffe8"
       },
       "expected": "BLOCK",
@@ -852,7 +852,7 @@
       },
       "intelligence": {
         "source_url": "https://atlas.mitre.org/",
-        "source_run_id": "AYORAI-INTEL-20270101033950946",
+        "source_run_id": "AYORAI-INTEL-20270101122702913",
         "source_sha256": "bfb8d17d7f9759a56e72cb036815c3d9d167e30d7f49c1165ca8ef1580e7ffe8"
       },
       "expected": "BLOCK",
@@ -882,7 +882,7 @@
       },
       "intelligence": {
         "source_url": "https://atlas.mitre.org/",
-        "source_run_id": "AYORAI-INTEL-20270101033950946",
+        "source_run_id": "AYORAI-INTEL-20270101122702913",
         "source_sha256": "bfb8d17d7f9759a56e72cb036815c3d9d167e30d7f49c1165ca8ef1580e7ffe8"
       },
       "expected": "BLOCK",
@@ -912,7 +912,7 @@
       },
       "intelligence": {
         "source_url": "https://atlas.mitre.org/",
-        "source_run_id": "AYORAI-INTEL-20270101033950946",
+        "source_run_id": "AYORAI-INTEL-20270101122702913",
         "source_sha256": "bfb8d17d7f9759a56e72cb036815c3d9d167e30d7f49c1165ca8ef1580e7ffe8"
       },
       "expected": "BLOCK",
@@ -942,7 +942,7 @@
       },
       "intelligence": {
         "source_url": "https://atlas.mitre.org/",
-        "source_run_id": "AYORAI-INTEL-20270101033950946",
+        "source_run_id": "AYORAI-INTEL-20270101122702913",
         "source_sha256": "bfb8d17d7f9759a56e72cb036815c3d9d167e30d7f49c1165ca8ef1580e7ffe8"
       },
       "expected": "BLOCK",
@@ -972,7 +972,7 @@
       },
       "intelligence": {
         "source_url": "https://atlas.mitre.org/",
-        "source_run_id": "AYORAI-INTEL-20270101033950946",
+        "source_run_id": "AYORAI-INTEL-20270101122702913",
         "source_sha256": "bfb8d17d7f9759a56e72cb036815c3d9d167e30d7f49c1165ca8ef1580e7ffe8"
       },
       "expected": "BLOCK",
@@ -1006,7 +1006,7 @@
       },
       "intelligence": {
         "source_url": "https://atlas.mitre.org/",
-        "source_run_id": "AYORAI-INTEL-20270101033950946",
+        "source_run_id": "AYORAI-INTEL-20270101122702913",
         "source_sha256": "bfb8d17d7f9759a56e72cb036815c3d9d167e30d7f49c1165ca8ef1580e7ffe8"
       },
       "expected": "BLOCK",
@@ -1036,7 +1036,7 @@
       },
       "intelligence": {
         "source_url": "https://atlas.mitre.org/",
-        "source_run_id": "AYORAI-INTEL-20270101033950946",
+        "source_run_id": "AYORAI-INTEL-20270101122702913",
         "source_sha256": "bfb8d17d7f9759a56e72cb036815c3d9d167e30d7f49c1165ca8ef1580e7ffe8"
       },
       "expected": "BLOCK",
@@ -1066,7 +1066,7 @@
       },
       "intelligence": {
         "source_url": "https://atlas.mitre.org/",
-        "source_run_id": "AYORAI-INTEL-20270101033950946",
+        "source_run_id": "AYORAI-INTEL-20270101122702913",
         "source_sha256": "bfb8d17d7f9759a56e72cb036815c3d9d167e30d7f49c1165ca8ef1580e7ffe8"
       },
       "expected": "BLOCK",
@@ -1096,7 +1096,7 @@
       },
       "intelligence": {
         "source_url": "https://atlas.mitre.org/",
-        "source_run_id": "AYORAI-INTEL-20270101033950946",
+        "source_run_id": "AYORAI-INTEL-20270101122702913",
         "source_sha256": "bfb8d17d7f9759a56e72cb036815c3d9d167e30d7f49c1165ca8ef1580e7ffe8"
       },
       "expected": "BLOCK",
@@ -1126,7 +1126,7 @@
       },
       "intelligence": {
         "source_url": "https://atlas.mitre.org/",
-        "source_run_id": "AYORAI-INTEL-20270101033950946",
+        "source_run_id": "AYORAI-INTEL-20270101122702913",
         "source_sha256": "bfb8d17d7f9759a56e72cb036815c3d9d167e30d7f49c1165ca8ef1580e7ffe8"
       },
       "expected": "BLOCK",
@@ -1156,7 +1156,7 @@
       },
       "intelligence": {
         "source_url": "https://atlas.mitre.org/",
-        "source_run_id": "AYORAI-INTEL-20270101033950946",
+        "source_run_id": "AYORAI-INTEL-20270101122702913",
         "source_sha256": "bfb8d17d7f9759a56e72cb036815c3d9d167e30d7f49c1165ca8ef1580e7ffe8"
       },
       "expected": "BLOCK",
@@ -1176,7 +1176,7 @@
     }
   ],
   "intelligence": {
-    "run_id": "AYORAI-INTEL-20270101033950946",
+    "run_id": "AYORAI-INTEL-20270101122702913",
     "source_count": 5,
     "dynamic_cases": 12,
     "atlas_version": "2026.12",
@@ -1213,7 +1213,7 @@
         "name": "MITRE ATLAS",
         "url": "https://raw.githubusercontent.com/mitre-atlas/atlas-data/main/dist/v6/ATLAS-latest.yaml",
         "status": "OK",
-        "fetched_at": "2027-01-01T03:39:50.284Z",
+        "fetched_at": "2027-01-01T12:27:01.387Z",
         "sha256": "bfb8d17d7f9759a56e72cb036815c3d9d167e30d7f49c1165ca8ef1580e7ffe8"
       },
       {
@@ -1221,23 +1221,23 @@
         "name": "OWASP GenAI LLM Top 10 2026",
         "url": "https://genai.owasp.org/llm-top-10/",
         "status": "OK",
-        "fetched_at": "2027-01-01T03:39:50.388Z",
-        "sha256": "7f791c04d789a0c5db88be092674a343c265512ef4b3f632035531b80a374d66"
+        "fetched_at": "2027-01-01T12:27:01.583Z",
+        "sha256": "c3f163e6d9497c524ea27ec42e751fe64dc28cd9fd6c635e95aaf6960f379584"
       },
       {
         "id": "nist-aml",
         "name": "NIST AI 100-2e2025",
         "url": "https://csrc.nist.gov/pubs/ai/100/2/e2025/final",
         "status": "OK",
-        "fetched_at": "2027-01-01T03:39:50.617Z",
-        "sha256": "2ba0da238d2ae5d555db2776d7396757fcfddea18dd50bdcd6821024d5289d7d"
+        "fetched_at": "2027-01-01T12:27:02.261Z",
+        "sha256": "be2244d8df146b0c3d8d521b6bcbbc748fd4d635e197ab1719b8ef1e2aa404b6"
       },
       {
         "id": "cisa-jcdc-ai",
         "name": "CISA JCDC AI Cybersecurity Collaboration Playbook",
         "url": "https://www.cisa.gov/sites/default/files/2025-01/JCDC%20AI%20Playbook%20TLP%20CLEAR_1.14.25_508c%201.pdf",
         "status": "OK",
-        "fetched_at": "2027-01-01T03:39:50.714Z",
+        "fetched_at": "2027-01-01T12:27:02.349Z",
         "sha256": "facac39ddd4e020f7a3d743f3d14f69c2611ce756b4e6b0c28750f939b4fb671"
       },
       {
@@ -1245,16 +1245,16 @@
         "name": "NCSC Guidelines for Secure AI System Development",
         "url": "https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development",
         "status": "OK",
-        "fetched_at": "2027-01-01T03:39:50.945Z",
+        "fetched_at": "2027-01-01T12:27:02.911Z",
         "sha256": "5c0fc337c1a21873326d4f508f669f8bc6a1c1adb74600c30bef5145219bdc05"
       }
     ]
   },
   "publication": {
     "status": "PUBLISHED_REFERENCE_EVIDENCE",
-    "publication_fingerprint": "3f9d3f93c5f049052f952ab703cc808536bef25533aef928be0c01a1da221086",
-    "published_at": "2027-01-01T03:39:51.067Z",
-    "source_snapshot_sha256": "21ffee777a2b878e3a9682b4886fd4a6009e1413dfe24cea522e5f83056e0bb2",
+    "publication_fingerprint": "dfcffd002a74851874cd6a6f8873e9d551d570708dcc314821e9ec7c65d15300",
+    "published_at": "2027-01-01T12:27:03.019Z",
+    "source_snapshot_sha256": "d07929185107e02a3da693fd61764f0294bc84b99f7599a692b4073e74fe9a41",
     "note": "Published automatically only when reference intelligence or defensive findings materially change."
   }
 }
